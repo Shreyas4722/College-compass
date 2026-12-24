@@ -1,5 +1,5 @@
 import { Link, useParams } from 'react-router-dom'
-import { ArrowLeft, ExternalLink, MapPin } from 'lucide-react'
+import { ArrowLeft, MapPin } from 'lucide-react'
 import { useApi } from '../api'
 import Photo from '../components/Photo'
 import Status from '../components/Status'
@@ -25,10 +25,7 @@ export default function PersonPage() {
               <p>{theirs.map((s, i) => <span key={s.slug}>{i > 0 && ', '}<Link to={`/schools/${s.slug}`}>{s.name}</Link></span>)}{!theirs.length && p.group}</p>
               {p.officeHours && <p>Office hours: {p.officeHours}</p>}
               {p.email && <p><a href={`mailto:${p.email}`}>{p.email}</a></p>}
-              <div className="actions">
-                {p.placeSlug && <Link className="btn btn-main" to={`/map?place=${p.placeSlug}`}><MapPin size={18} /> Find their office{p.room && ` (room ${p.room})`}</Link>}
-                {p.profileUrl && <a className="btn" href={p.profileUrl} target="_blank" rel="noreferrer">University profile <ExternalLink size={16} /></a>}
-              </div>
+              {p.placeSlug && <div className="actions"><Link className="btn btn-main" to={`/map?place=${p.placeSlug}`}><MapPin size={18} /> Find their office{p.room && ` (room ${p.room})`}</Link></div>}
             </div>
           </div>
           <div className="prose">{p.bio?.map((line, i) => <p key={i}>{line}</p>)}</div>

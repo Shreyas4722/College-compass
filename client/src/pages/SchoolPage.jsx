@@ -1,5 +1,5 @@
 import { Link, useParams } from 'react-router-dom'
-import { ArrowLeft, ExternalLink, MapPin } from 'lucide-react'
+import { ArrowLeft, MapPin } from 'lucide-react'
 import { useApi } from '../api'
 import People from '../components/People'
 import Photo from '../components/Photo'
@@ -53,10 +53,7 @@ export default function SchoolPage() {
             <div>
               <h1>{s.name}</h1>
               <Paragraphs lines={s.about} />
-              <div className="actions">
-                {s.placeSlug && <Link className="btn btn-main" to={`/map?place=${s.placeSlug}`}><MapPin size={18} /> Find it on the map</Link>}
-                {s.url && <a className="btn" href={s.url} target="_blank" rel="noreferrer">University page <ExternalLink size={16} /></a>}
-              </div>
+              {s.placeSlug && <div className="actions"><Link className="btn btn-main" to={`/map?place=${s.placeSlug}`}><MapPin size={18} /> Find it on the map</Link></div>}
             </div>
             {photo && <img src={photo} alt="" />}
           </div>
