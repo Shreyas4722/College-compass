@@ -8,8 +8,7 @@
       "Alliance School of Advanced Engineering"
     ],
     "category": "academic",
-    "description": "Alliance School of Advanced Engineering: engineering programmes and labs.",
-    "tourUrl": "https://www.alliance.edu.in/campus-tour/asae.html"
+    "description": "Alliance School of Advanced Engineering: engineering programmes and labs."
   },
   {
     "slug": "computing-block",
@@ -20,8 +19,7 @@
       "Alliance School of Advanced Computing"
     ],
     "category": "academic",
-    "description": "Alliance School of Advanced Computing: computer science, IT and data science.",
-    "tourUrl": "https://www.alliance.edu.in/campus-tour/asac.html"
+    "description": "Alliance School of Advanced Computing: computer science, IT and data science."
   },
   {
     "slug": "business-block",
@@ -32,8 +30,7 @@
       "Alliance School of Business"
     ],
     "category": "academic",
-    "description": "Alliance School of Business: MBA, BBA and management programmes.",
-    "tourUrl": "https://www.alliance.edu.in/campus-tour/asob.html"
+    "description": "Alliance School of Business: MBA, BBA and management programmes."
   },
   {
     "slug": "law-block",
@@ -43,8 +40,7 @@
       "Alliance School of Law"
     ],
     "category": "academic",
-    "description": "Alliance School of Law: undergraduate and postgraduate law programmes.",
-    "tourUrl": "https://www.alliance.edu.in/campus-tour/asol.html"
+    "description": "Alliance School of Law: undergraduate and postgraduate law programmes."
   },
   {
     "slug": "liberal-arts-block",
@@ -54,8 +50,7 @@
       "Alliance School of Liberal Arts"
     ],
     "category": "academic",
-    "description": "Alliance School of Liberal Arts: humanities and social sciences.",
-    "tourUrl": "https://www.alliance.edu.in/campus-tour/asla.html"
+    "description": "Alliance School of Liberal Arts: humanities and social sciences."
   },
   {
     "slug": "sciences-block",
@@ -65,8 +60,7 @@
       "Alliance School of Sciences"
     ],
     "category": "academic",
-    "description": "Alliance School of Sciences: physics, chemistry and biology.",
-    "tourUrl": "https://www.alliance.edu.in/campus-tour/asos.html"
+    "description": "Alliance School of Sciences: physics, chemistry and biology."
   },
   {
     "slug": "design-block",
@@ -76,8 +70,7 @@
       "Alliance School of Design"
     ],
     "category": "academic",
-    "description": "Alliance School of Design: product design and visual arts.",
-    "tourUrl": "https://www.alliance.edu.in/campus-tour/asod.html"
+    "description": "Alliance School of Design: product design and visual arts."
   },
   {
     "slug": "economics-block",
@@ -87,8 +80,7 @@
       "Alliance School of Economics"
     ],
     "category": "academic",
-    "description": "Alliance School of Economics: economics, finance and policy.",
-    "tourUrl": "https://www.alliance.edu.in/campus-tour/asoe.html"
+    "description": "Alliance School of Economics: economics, finance and policy."
   },
   {
     "slug": "film-and-media-block",
@@ -97,8 +89,7 @@
       "ASOFM"
     ],
     "category": "academic",
-    "description": "Alliance School of Film and Media: film, journalism and communication.",
-    "tourUrl": "https://www.alliance.edu.in/campus-tour/asofm.html"
+    "description": "Alliance School of Film and Media: film, journalism and communication."
   },
   {
     "slug": "arts-block",
@@ -108,8 +99,7 @@
       "Performing Arts"
     ],
     "category": "academic",
-    "description": "Performing and visual creative arts.",
-    "tourUrl": "https://www.alliance.edu.in/campus-tour/asopvca.html"
+    "description": "Performing and visual creative arts."
   },
   {
     "slug": "admin-block",
@@ -119,8 +109,7 @@
       "Admissions Office"
     ],
     "category": "facility",
-    "description": "Administration, admissions and student services.",
-    "tourUrl": "https://www.alliance.edu.in/campus-tour/allianceuniversity.html"
+    "description": "Administration, admissions and student services."
   },
   {
     "slug": "library",
@@ -129,8 +118,7 @@
       "Central Library"
     ],
     "category": "facility",
-    "description": "Main campus library.",
-    "tourUrl": "https://www.alliance.edu.in/campus-tour/allianceuniversity.html"
+    "description": "Main campus library."
   },
   {
     "slug": "auditorium",
@@ -146,16 +134,13 @@
       "Entrance"
     ],
     "category": "entrance",
-    "description": "Main campus entrance and security."
-  },
-  {
-    "slug": "hostel",
-    "name": "Hostel",
-    "aliases": [
-      "Hostels"
-    ],
-    "category": "residence",
-    "description": "On-campus student accommodation."
+    "description": "Main campus entrance and security.",
+    "position": {
+      "lat": 12.7311534,
+      "lng": 77.7064311,
+      "source": "osm",
+      "osmId": "node/1813727264"
+    }
   },
   {
     "slug": "sports-complex",
@@ -176,11 +161,13 @@
     "description": "Multi-cuisine food court."
   },
   {
-    "slug": "aromas-cafe",
-    "name": "Aromas Café",
-    "aliases": [],
+    "slug": "aromas",
+    "name": "Aromas",
+    "aliases": [
+      "Aromas Café"
+    ],
     "category": "dining",
-    "description": "Coffee, other drinks and light snacks."
+    "description": "Multi-cuisine restaurant within walking distance of the hostels."
   },
   {
     "slug": "ananta-ahaar",
@@ -210,7 +197,7 @@
     "name": "Amul",
     "aliases": [],
     "category": "dining",
-    "description": "Ice cream and dairy kiosk."
+    "description": "Ice cream stand."
   },
   {
     "slug": "department-store",
@@ -221,5 +208,53 @@
     ],
     "category": "facility",
     "description": "Daily essentials and snacks near the hostels."
+  },
+  {
+    "slug": "hostel-north",
+    "name": "Hostel (north building)",
+    "aliases": [
+      "Hostel",
+      "Dormitory"
+    ],
+    "category": "residence",
+    "description": "On-campus student accommodation.",
+    "position": {
+      "lat": 12.729259249999998,
+      "lng": 77.71002659999999,
+      "source": "osm",
+      "osmId": "relation/3786785"
+    }
+  },
+  {
+    "slug": "hostel-south",
+    "name": "Hostel (south building)",
+    "aliases": [
+      "Hostel",
+      "Dormitory"
+    ],
+    "category": "residence",
+    "description": "On-campus student accommodation.",
+    "position": {
+      "lat": 12.728202249999999,
+      "lng": 77.7100105,
+      "source": "osm",
+      "osmId": "relation/3786786"
+    }
+  },
+  {
+    "slug": "car-park",
+    "name": "Car Park",
+    "aliases": [
+      "Parking",
+      "Alliance University Car Parking"
+    ],
+    "category": "facility",
+    "description": "Open-air car park near the gate.",
+    "position": {
+      "lat": 12.7310691,
+      "lng": 77.7069213,
+      "source": "osm",
+      "osmId": "node/1813727203"
+    }
   }
 ]

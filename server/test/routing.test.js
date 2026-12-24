@@ -1,7 +1,7 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
 import { createRouter } from '../src/lib/routing.js'
-import { buildCampusData, matchPlaces } from '../src/lib/osm.js'
+import { buildCampusData, matchPlaces, withGeometry } from '../src/lib/osm.js'
 import { gridNetwork } from './fixtures.js'
 
 const router = createRouter(gridNetwork)
@@ -57,4 +57,16 @@ test('places match OSM on exact names and aliases only', () => {
   const r = matchPlaces([{ name: 'Nescafé' }, { name: 'Law Block' }], osm)
   assert.deepEqual([r.matched, r.unmatched], [['Nescafé'], ['Law Block']])
   assert.deepEqual(r.places[0].position, { lat: 1, lng: 2, source: 'osm', osmId: 'node/7' })
+})
+
+test('OSM API responses get geometry, and linked places follow their OSM object', () => {
+  const osm = withGeometry({ elements: [
+    { type: 'node', id: 1, lat: 0, lon: 0 }, { type: 'node', id: 2, lat: 2, lon: 4 },
+    { type: 'way', id: 5, nodes: [1, 2, 99], tags: { highway: 'footway' } },
+    { type: 'relation', id: 6, members: [], tags: { route: 'bus' } },
+  ] })
+  assert.equal(osm.elements.length, 3)
+  assert.equal(buildCampusData(osm).network.edges.length, 1)
+  const linked = [{ name: 'Path', position: { lat: 9, lng: 9, source: 'osm', osmId: 'way/5' } }]
+  assert.deepEqual(matchPlaces(linked, osm).places[0].position, { lat: 1, lng: 2, source: 'osm', osmId: 'way/5' })
 })

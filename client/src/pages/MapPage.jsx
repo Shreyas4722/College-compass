@@ -76,6 +76,7 @@ function PlaceList({ places, onSelect }) {
     return places.filter((p) =>
       (!category || p.category === category) &&
       [p.name, p.building, p.description, ...(p.aliases || [])].join(' ').toLowerCase().includes(needle))
+      .sort((a, b) => Boolean(b.position) - Boolean(a.position))
   }, [places, q, category])
 
   return (
@@ -100,6 +101,7 @@ function PlaceList({ places, onSelect }) {
           </li>
         ))}
       </ul>
+      <a className="btn" href="https://www.immersivetourz.com/allianceuniversity/" target="_blank" rel="noreferrer">360° campus tour <ExternalLink size={16} /></a>
       {!shown.length && <p className="notice">No places match. Try a shorter word or clear the filter.</p>}
     </>
   )

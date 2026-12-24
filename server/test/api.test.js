@@ -11,6 +11,7 @@ const { createRouter } = await import('../src/lib/routing.js')
 const { seed, seedIfEmpty } = await import('../src/lib/seed.js')
 const { default: Place } = await import('../src/models/Place.js')
 const { default: FacultyMember } = await import('../src/models/FacultyMember.js')
+const { router: campusRouter, seedPlaces } = await import('../src/lib/campusData.js')
 const { gridNetwork } = await import('./fixtures.js')
 
 const api = request(createApp({ router: createRouter(gridNetwork) }))
@@ -30,7 +31,7 @@ beforeEach(async () => {
 
 test('lists, filters and searches places', async () => {
   const all = await api.get('/api/places').expect(200)
-  assert.equal(all.body.length, 23)
+  assert.equal(all.body.length, seedPlaces.length)
   const food = await api.get('/api/places?category=dining&q=nescafe').expect(200)
   assert.deepEqual(food.body.map((p) => p.slug), ['nescafe'])
   await api.get('/api/places?category=nope').expect(400)
@@ -78,11 +79,21 @@ test('re-seeding keeps hand-placed pins and does not duplicate', async () => {
   await pin('library', 12.731, 77.71).expect(200)
   await seed()
   assert.equal((await Place.findOne({ slug: 'library' })).position.lat, 12.731)
-  assert.equal(await Place.countDocuments(), 23)
+  assert.equal(await Place.countDocuments(), seedPlaces.length)
   assert.equal(await seedIfEmpty(), null)
 })
 
 test('unknown routes return JSON 404', async () => {
   const r = await api.get('/api/nope').expect(404)
   assert.equal(r.body.error, 'Not found')
+})
+
+test('every pinned seed place can be reached from the main gate on the real network', () => {
+  const pinned = seedPlaces.filter((p) => p.position)
+  const gate = pinned.find((p) => p.slug === 'main-gate')
+  assert.ok(pinned.length >= 4)
+  for (const p of pinned.filter((x) => x !== gate)) {
+    const r = campusRouter.findRoute(gate.position, p.position)
+    assert.ok(r && r.distanceM < 2000, `${p.name}: ${r?.distanceM}`)
+  }
 })

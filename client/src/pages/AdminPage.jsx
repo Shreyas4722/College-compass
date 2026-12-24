@@ -47,6 +47,7 @@ function PinEditor({ token, onSignOut }) {
   const [changes, setChanges] = useState({}) // saved this visit, by slug
   const [slug, setSlug] = useState(null)
   const [draft, setDraft] = useState(null)
+  const [found, setFound] = useState(null) // last GPS fix. Only this moves the map, clicks don't.
   const [message, setMessage] = useState(null)
   const [adding, setAdding] = useState({ name: '', category: 'academic' })
 
@@ -59,17 +60,19 @@ function PinEditor({ token, onSignOut }) {
     setMessage(null)
     try { await work() } catch (err) { setMessage(err.message) }
   }
-  const select = (next) => { setSlug(next); setDraft(null); setMessage(null) }
+  const select = (next) => { setSlug(next); setDraft(null); setFound(null); setMessage(null) }
   const keep = (saved) => setChanges((c) => ({ ...c, [saved.slug]: saved }))
 
   const save = () => run(async () => {
     keep(await api(`/places/${slug}`, { method: 'PATCH', token, body: JSON.stringify({ position: { lat: draft[0], lng: draft[1] } }) }))
     setDraft(null)
+    setFound(null)
     setMessage(`Saved ${place.name}.`)
   })
   const gps = () => run(async () => {
     const { at, accuracy } = await locate()
     setDraft(at)
+    setFound(at)
     setMessage(`Accurate to about ${accuracy} m. Click the map to adjust it.`)
   })
   const add = (e) => {
@@ -86,7 +89,7 @@ function PinEditor({ token, onSignOut }) {
     <main className="map-page">
       <CampusMap
         campus={campus.data} places={list} selected={slug} onSelect={select} draft={draft}
-        focus={draft || (place?.position && [place.position.lat, place.position.lng])}
+        focus={found || (place?.position && [place.position.lat, place.position.lng])}
         onMapClick={slug ? setDraft : undefined}
       />
       <section className="panel" aria-label="Edit places">

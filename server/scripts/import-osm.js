@@ -2,36 +2,27 @@
  * Builds data/campus-map.geojson and data/network.json from OpenStreetMap,
  * and adds positions to data/places.json where a mapped name matches one of ours.
  *
- *   npm run import:osm                   download from the Overpass API
- *   npm run import:osm -- response.json  use a saved Overpass response
+ *   npm run import:osm                   download from the OpenStreetMap API
+ *   npm run import:osm -- response.json  use a saved map.json response
  *
  * Map data (c) OpenStreetMap contributors, ODbL.
  */
 import { readFileSync, writeFileSync } from 'node:fs'
-import { CAMPUS } from '../src/config.js'
-import { buildCampusData, matchPlaces } from '../src/lib/osm.js'
+import { buildCampusData, matchPlaces, withGeometry } from '../src/lib/osm.js'
 
-const RADIUS_M = 900
-const around = `(around:${RADIUS_M},${CAMPUS.lat},${CAMPUS.lng})`
-const QUERY = `[out:json][timeout:60];
-(way["highway"]${around};way["building"]${around};
- nwr["amenity"]${around};nwr["leisure"]${around};nwr["shop"]${around};
- nwr["barrier"="gate"]${around};nwr["name"]["building"]${around};
- nwr["landuse"="education"]${around};nwr["natural"="water"]${around};);
-out body geom;`
+// Covers the campus and the roads right around it.
+const BBOX = [77.705, 12.726, 77.712, 12.7335] // west, south, east, north
 
 async function download() {
-  const res = await fetch('https://overpass-api.de/api/interpreter', {
-    method: 'POST',
-    body: new URLSearchParams({ data: QUERY }),
+  const res = await fetch(`https://api.openstreetmap.org/api/0.6/map.json?bbox=${BBOX}`, {
     headers: { 'User-Agent': 'campus-map-importer/2.0' },
   })
-  if (!res.ok) throw new Error(`Overpass returned ${res.status}: ${(await res.text()).slice(0, 300)}`)
+  if (!res.ok) throw new Error(`OpenStreetMap returned ${res.status}: ${(await res.text()).slice(0, 300)}`)
   return res.json()
 }
 
 const file = process.argv[2]
-const osm = file ? JSON.parse(readFileSync(file, 'utf8')) : await download()
+const osm = withGeometry(file ? JSON.parse(readFileSync(file, 'utf8')) : await download())
 const { map, network, dropped } = buildCampusData(osm)
 if (!network.edges.length) throw new Error('No walkable paths in the response; nothing was written')
 

@@ -111,7 +111,7 @@ export function buildSteps(legs, from, to) {
     if (metres < 0.5) continue
     const heading = bearing(leg.a, leg.b)
     const on = surface(leg.edge)
-    const along = on ? (leg.edge.kind === 'steps' ? ' and take the steps' : ` onto ${on}`) : ''
+    const along = on && on !== last?.on ? (leg.edge.kind === 'steps' ? ' and take the steps' : ` onto ${on}`) : ''
     if (!last) {
       steps.push({ type: 'start', text: `Head ${compass(heading)}${on ? ` on ${on}` : ''}`, metres, at: [leg.a.lat, leg.a.lng] })
     } else {

@@ -9,6 +9,32 @@ const coords = (geometry) => geometry.map((p) => [p.lon, p.lat])
 const walkable = (t) =>
   WALKABLE.has(t.highway) && t.foot !== 'no' && (t.access !== 'no' || t.foot === 'yes')
 
+/** The OSM API lists nodes separately. This puts coordinates and bounds on each way and relation. */
+export function withGeometry(osm) {
+  const nodes = new Map(osm.elements.filter((e) => e.type === 'node').map((n) => [n.id, n]))
+  const place = (el, geometry) => {
+    if (!geometry.length) return el
+    const lats = geometry.map((p) => p.lat)
+    const lons = geometry.map((p) => p.lon)
+    const bounds = { minlat: Math.min(...lats), maxlat: Math.max(...lats), minlon: Math.min(...lons), maxlon: Math.max(...lons) }
+    return { ...el, geometry, bounds }
+  }
+  const ways = new Map(osm.elements.filter((e) => e.type === 'way').map((w) => {
+    const ids = w.nodes.filter((id) => nodes.has(id)) // ways can run past the edge of the download
+    return [w.id, place({ ...w, nodes: ids }, ids.map((id) => ({ lat: nodes.get(id).lat, lon: nodes.get(id).lon })))]
+  }))
+  const elements = osm.elements
+    // Bus routes, boundaries and the like are relations too, and are not wanted here.
+    .filter((e) => e.type !== 'relation' || e.tags?.building)
+    .map((e) => {
+      if (e.type === 'way') return ways.get(e.id)
+      if (e.type !== 'relation') return e
+      const members = e.members.map((m) => ({ ...m, geometry: ways.get(m.ref)?.geometry }))
+      return { ...place(e, members.filter((m) => m.role === 'outer').flatMap((m) => m.geometry || [])), members }
+    })
+  return { elements }
+}
+
 export function buildCampusData(osm) {
   const features = []
   const nodes = {}
@@ -23,8 +49,11 @@ export function buildCampusData(osm) {
       continue
     }
     if (el.type === 'relation') {
-      const outer = (el.members || []).filter((m) => m.role === 'outer' && m.geometry).map((m) => coords(m.geometry)).filter(closed)
-      if (outer.length) features.push(feature(el, { type: 'MultiPolygon', coordinates: outer.map((r) => [r]) }))
+      const rings = (role) => el.members.filter((m) => m.role === role && m.geometry).map((m) => coords(m.geometry)).filter(closed)
+      const outer = rings('outer')
+      // With several outlines we can't tell which one a courtyard belongs to, so draw them solid.
+      if (outer.length === 1) features.push(feature(el, { type: 'Polygon', coordinates: [outer[0], ...rings('inner')] }))
+      else if (outer.length) features.push(feature(el, { type: 'MultiPolygon', coordinates: outer.map((r) => [r]) }))
       continue
     }
     const line = coords(el.geometry || [])
@@ -84,16 +113,21 @@ function centre(el) {
   return b && { lat: (b.minlat + b.maxlat) / 2, lng: (b.minlon + b.maxlon) / 2 }
 }
 
-/** Exact name or alias matches only: a wrong pin is worse than a missing one. */
+/**
+ * A place already tied to an OSM object is refreshed from it. Otherwise only an
+ * exact name or alias counts: a wrong pin is worse than a missing one.
+ */
 export function matchPlaces(places, osm) {
   const named = new Map()
   for (const el of osm.elements) {
     if (el.tags?.name && !el.tags.highway && centre(el)) named.set(norm(el.tags.name), el)
   }
+  const byId = new Map(osm.elements.map((el) => [`${el.type}/${el.id}`, el]))
   const matched = []
   const unmatched = []
   const out = places.map((place) => {
-    const el = [place.name, ...(place.aliases || [])].map((n) => named.get(norm(n))).find(Boolean)
+    const linked = byId.get(place.position?.osmId)
+    const el = (linked && centre(linked) ? linked : null) || [place.name, ...(place.aliases || [])].map((n) => named.get(norm(n))).find(Boolean)
     if (el) {
       matched.push(place.name)
       return { ...place, position: { ...centre(el), source: 'osm', osmId: `${el.type}/${el.id}` } }

@@ -43,7 +43,7 @@ npm test
 | File in `server/data` | Source |
 | --- | --- |
 | `campus-map.geojson`, `network.json` | OpenStreetMap, written by `npm run import:osm` |
-| `places.json` | The team's list of places. Positions come from OpenStreetMap when the name matches exactly |
+| `places.json` | The team's list of places. Positions come from OpenStreetMap when the place is linked by `osmId` or its name matches exactly |
 | `faculty.json` | The list from version 1 of this app, based on the university website |
 
 Places without a known position are shown as "Not on the map yet" and can't be used for directions. We never guess a position. Pin them at `/admin`.
@@ -72,6 +72,16 @@ Map data © OpenStreetMap contributors, available under the [ODbL](https://www.o
 **Site on Vercel**: root directory `client`. `client/vercel.json` forwards `/api` to the Render service, so `VITE_API_URL` isn't needed.
 
 Deploy the API first, because the new site can't use the version 1 API. Version 2 uses new collections (`places`, `faculty_members`) and doesn't touch the old ones.
+
+## Roadmap
+
+1. **Pin the remaining places.** OpenStreetMap has the academic buildings but not their names, so 21 of 25 places still need a pin. One walk around campus with `/admin` open on a phone covers it.
+2. **Add the names and missing footpaths to OpenStreetMap**, then run `npm run import:osm` again. This improves the routes.
+3. **Add faculty offices.** The API already accepts `placeSlug`, `room` and `officeHours`, and the site shows them. The data has to be collected.
+4. **Rooms and floors**, starting with the busiest block: "Room 304, third floor, left from the lift".
+5. **QR signs at entrances** that open `/?from=<place>`, so visitors don't need GPS.
+6. **Step-free routes**: record ramps and lifts, and offer routes that avoid stairs.
+7. **Per-person editor accounts** in place of the shared admin token, with a history of changes.
 
 ## Team
 

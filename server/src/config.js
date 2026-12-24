@@ -13,4 +13,4 @@ export const config = {
 }
 
 // Alliance University Central Campus, Chikkahagade Cross, Anekal.
-export const CAMPUS = { lat: 12.729394, lng: 77.7093, maxRadiusM: 2000 }
+export const CAMPUS = { lat: 12.729394, lng: 77.7093, maxRadiusM: 1000 }
