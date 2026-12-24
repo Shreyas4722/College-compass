@@ -15,7 +15,7 @@ async function resolve(value) {
   const place = await Place.findOne({ slug: value }).lean()
   if (!place) throw new HttpError(404, `No place called "${value}"`)
   if (!place.position) throw new HttpError(422, `${place.name} has not been pinned on the map yet`)
-  return { lat: place.position.lat, lng: place.position.lng, name: place.name, slug: place.slug }
+  return { lat: place.position.lat, lng: place.position.lng, name: place.name, slug: place.slug, onCampus: true }
 }
 
 export const navigationRoutes = (router = defaultRouter) =>
@@ -31,5 +31,6 @@ export const navigationRoutes = (router = defaultRouter) =>
       const [from, to] = await Promise.all([resolve(q.from), resolve(q.to)])
       const route = router.findRoute(from, to)
       if (!route) throw new HttpError(422, 'No walking route found: one end is too far from the mapped campus paths')
+      for (const end of [from, to]) delete end.onCampus
       res.json({ from, to, ...route })
     })

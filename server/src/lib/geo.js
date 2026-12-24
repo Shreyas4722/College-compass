@@ -15,6 +15,23 @@ export function bearing(a, b) {
   return ((Math.atan2(x, y) * 180) / Math.PI + 360) % 360
 }
 
+/** Whether p is inside a closed ring of [lng, lat] points. */
+export function isInside(p, ring) {
+  let inside = false
+  for (let i = 1; i < ring.length; i++) {
+    const [x1, y1] = ring[i - 1]
+    const [x2, y2] = ring[i]
+    if ((y1 > p.lat) !== (y2 > p.lat) && p.lng < ((x2 - x1) * (p.lat - y1)) / (y2 - y1) + x1) inside = !inside
+  }
+  return inside
+}
+
+/** Metres from p to the nearest part of a ring's edge. */
+export function distanceToRing(p, ring) {
+  const at = ([lng, lat]) => ({ lat, lng })
+  return Math.min(...ring.slice(1).map((b, i) => distance(p, projectOnSegment(p, at(ring[i]), at(b)))))
+}
+
 /** Closest point to p on segment ab. A flat projection is accurate at campus scale. */
 export function projectOnSegment(p, a, b) {
   const k = Math.cos(rad(p.lat))

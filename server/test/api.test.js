@@ -11,7 +11,8 @@ const { createRouter } = await import('../src/lib/routing.js')
 const { seed, seedPlacesIfEmpty, syncUniversityData } = await import('../src/lib/seed.js')
 const { default: Place } = await import('../src/models/Place.js')
 const { default: FacultyMember } = await import('../src/models/FacultyMember.js')
-const { router: campusRouter, seedFaculty, seedPlaces, seedSchools } = await import('../src/lib/campusData.js')
+const { campusBoundary, router: campusRouter, seedFaculty, seedPlaces, seedSchools } = await import('../src/lib/campusData.js')
+const { distanceToRing, isInside } = await import('../src/lib/geo.js')
 const { gridNetwork } = await import('./fixtures.js')
 
 const api = request(createApp({ router: createRouter(gridNetwork) }))
@@ -140,4 +141,26 @@ test('every pinned seed place can be reached from the main gate on the real netw
     const r = campusRouter.findRoute(gate.position, p.position)
     assert.ok(r && r.distanceM < 2000, `${p.name}: ${r?.distanceM}`)
   }
+})
+
+test('no walk between two campus places leaves campus', () => {
+  const pinned = seedPlaces.filter((p) => p.position && !p.building)
+  for (const a of pinned) {
+    for (const b of pinned.filter((p) => p !== a)) {
+      const r = campusRouter.findRoute(a.position, b.position)
+      assert.ok(r, `${a.name} to ${b.name}: no route`)
+      const outside = r.path.filter(([lat, lng]) => !isInside({ lat, lng }, campusBoundary))
+      assert.equal(outside.length, 0, `${a.name} to ${b.name} goes outside`)
+    }
+  }
+})
+
+test('a walk from outside comes in along a road, not through the wall', () => {
+  const court = seedPlaces.find((p) => p.slug === 'basketball-court').position
+  const nextDoor = { lat: 12.7288, lng: 77.7070 } // in the housing layout beside the court
+  assert.ok(!isInside(nextDoor, campusBoundary) && distanceToRing(nextDoor, campusBoundary) > 15)
+  const r = campusRouter.findRoute(nextDoor, court)
+  assert.ok(r.steps.some((s) => s.text.includes('Alliance University Service Road')), JSON.stringify(r.steps))
+  const [lat, lng] = r.path.at(-1)
+  assert.ok(isInside({ lat, lng }, campusBoundary))
 })

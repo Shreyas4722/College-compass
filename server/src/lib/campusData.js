@@ -15,4 +15,6 @@ export const seedSchools = read('schools.json', [])
 // Both files are written by `npm run import:osm`.
 export const campusMap = read('campus-map.geojson', empty)
 export const network = read('network.json', { nodes: {}, edges: [] })
-export const router = createRouter(network)
+const campus = campusMap.features.find((f) => f.properties.amenity === 'university' && f.geometry.type === 'Polygon')
+export const campusBoundary = campus?.geometry.coordinates[0]
+export const router = createRouter(network, campusBoundary)

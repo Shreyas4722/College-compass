@@ -1,25 +1,35 @@
-import { bearing, distance, projectOnSegment } from './geo.js'
+import { bearing, distance, distanceToRing, isInside, projectOnSegment } from './geo.js'
 
 const WALK_M_PER_MIN = 78 // 4.7 km/h
 const MAX_SNAP_M = 300
+const GPS_SLACK_M = 15 // someone just inside the wall can seem to be just outside it
 
 /**
  * network: { nodes: { id: [lng, lat] }, edges: [{ a, b, name?, kind }] }
- * Returns { findRoute(from, to) } where from/to are { lat, lng, name? }.
+ * boundary: the campus wall, as a closed ring of [lng, lat]. Without one, every path is treated alike.
+ * Returns { findRoute(from, to) } where from/to are { lat, lng, name?, onCampus? }.
+ *
+ * Some roads outside run right along the wall. So a place on campus only ever joins a campus
+ * path, a walk between two of them never leaves campus, and a walk from outside has to come in
+ * along a road that crosses the boundary.
  */
-export function createRouter(network) {
+export function createRouter(network, boundary) {
   const nodes = new Map(Object.entries(network.nodes).map(([id, [lng, lat]]) => [id, { lat, lng }]))
   const edges = network.edges.map((e) => ({ ...e, a: String(e.a), b: String(e.b) }))
   const graph = new Map([...nodes.keys()].map((id) => [id, []]))
+  const within = (p) => !boundary || isInside(p, boundary)
+  const campusNodes = new Set([...nodes].filter(([, p]) => within(p)).map(([id]) => id))
+  const onCampus = (edge) => campusNodes.has(edge.a) && campusNodes.has(edge.b)
   const link = (g, a, b, metres, edge) => {
     g.get(a).push({ to: b, metres, edge })
     g.get(b).push({ to: a, metres, edge })
   }
   for (const e of edges) link(graph, e.a, e.b, distance(nodes.get(e.a), nodes.get(e.b)), e)
 
-  function snap(p) {
+  function snap(p, inside) {
     let best = null
     for (const edge of edges) {
+      if (onCampus(edge) !== inside) continue
       const point = projectOnSegment(p, nodes.get(edge.a), nodes.get(edge.b))
       const gap = distance(p, point)
       if (!best || gap < best.gap) best = { edge, point: { lat: point.lat, lng: point.lng }, t: point.t, gap }
@@ -28,8 +38,9 @@ export function createRouter(network) {
   }
 
   function findRoute(from, to) {
-    const start = snap(from)
-    const end = snap(to)
+    const [fromInside, toInside] = [from, to].map((p) => p.onCampus || within(p) || distanceToRing(p, boundary) <= GPS_SLACK_M)
+    const start = snap(from, fromInside)
+    const end = snap(to, toInside)
     if (!start || !end) return null
 
     // Overlay the two snapped points on the graph for this request only.
@@ -59,7 +70,7 @@ export function createRouter(network) {
       if (u === 'end') break
       done.add(u)
       for (const n of [...(graph.get(u) || []), ...(extra.get(u) || [])]) {
-        if (done.has(n.to)) continue
+        if (done.has(n.to) || (fromInside && toInside && !onCampus(n.edge))) continue
         const d = dist.get(u) + n.metres
         if (d < (dist.get(n.to) ?? Infinity)) {
           dist.set(n.to, d)
