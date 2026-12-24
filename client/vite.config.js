@@ -2,7 +2,7 @@ import { defineConfig } from 'vite'
 import react from '@vitejs/plugin-react'
 import { VitePWA } from 'vite-plugin-pwa'
 
-const api = process.env.API_PROXY || 'http://localhost:5000'
+const api = process.env.API_PROXY || 'http://localhost:5001'
 const proxy = { '/api': { target: api, changeOrigin: true } }
 
 export default defineConfig({

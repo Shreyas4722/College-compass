@@ -15,20 +15,26 @@ Links can be shared: `/?place=library`, `/tour?scene=Moot%20Court`, or `/?from=m
 
 You need Node.js 20.19 or later and MongoDB (local, or a free Atlas cluster).
 
+Run these from the project folder (the one that contains `server` and `client`):
+
 ```bash
 cd server
 npm install
-cp .env.example .env   # set MONGODB_URI and ADMIN_TOKEN
-npm run dev            # http://localhost:5000, fills an empty database by itself
+cp .env.example .env
+npm run dev
 ```
 
-In a second terminal:
+The API runs at http://localhost:5001 and fills an empty database by itself. `.env` expects MongoDB on your own computer; for Atlas, change `MONGODB_URI`. Set `ADMIN_TOKEN` to edit places at `/admin`.
+
+In a second terminal, from the project folder again:
 
 ```bash
 cd client
 npm install
-npm run dev            # http://localhost:3000
+npm run dev
 ```
+
+Then open http://localhost:3000.
 
 ## Tests
 
