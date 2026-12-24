@@ -1,53 +1,18 @@
-import express from 'express'
 import mongoose from 'mongoose'
-import cors from 'cors'
-import dotenv from 'dotenv'
-import locationRoutes from './routes/locations.js'
-import facultyRoutes from './routes/faculty.js'
+import { createApp } from './src/app.js'
+import { config } from './src/config.js'
+import { seedIfEmpty } from './src/lib/seed.js'
 
-dotenv.config()
+await mongoose.connect(config.mongoUri)
+const seeded = await seedIfEmpty()
+if (seeded) console.log(`Empty database: seeded ${seeded.places} places and ${seeded.faculty} faculty members`)
+if (!config.adminToken) console.warn('ADMIN_TOKEN is not set, so editing is disabled')
 
-const app = express()
-const PORT = process.env.PORT || 5000
+const server = createApp().listen(config.port, () => console.log(`API listening on port ${config.port}`))
 
-// Middleware
-app.use(cors({
-  origin: ['https://college-compass-one.vercel.app', 'http://localhost:3000'],
-  credentials: true
-}))
-app.use(express.json())
-
-// MongoDB Connection
-const connectDB = async () => {
-  try {
-    await mongoose.connect(process.env.MONGODB_URI || 'mongodb://localhost:27017/college_compass', {
-      useNewUrlParser: true,
-      useUnifiedTopology: true,
-    })
-    console.log('✅ MongoDB connected successfully')
-  } catch (error) {
-    console.error('❌ MongoDB connection error:', error)
-    process.exit(1)
-  }
+for (const signal of ['SIGINT', 'SIGTERM']) {
+  process.on(signal, () => server.close(async () => {
+    await mongoose.disconnect()
+    process.exit(0)
+  }))
 }
-
-connectDB()
-
-// Routes
-app.use('/api/locations', locationRoutes)
-app.use('/api/faculty', facultyRoutes)
-
-// Health check
-app.get('/api/health', (req, res) => {
-  res.json({ status: 'ok', message: 'College Compass API is running' })
-})
-
-// Error handling middleware
-app.use((err, req, res, next) => {
-  console.error(err.stack)
-  res.status(500).json({ error: 'Something went wrong!' })
-})
-
-app.listen(PORT, () => {
-  console.log(`🚀 Server running on http://localhost:${PORT}`)
-})

@@ -1,0 +1,225 @@
+[
+  {
+    "slug": "btech-block",
+    "name": "BTech Block",
+    "aliases": [
+      "ASAE",
+      "Engineering Block",
+      "Alliance School of Advanced Engineering"
+    ],
+    "category": "academic",
+    "description": "Alliance School of Advanced Engineering: engineering programmes and labs.",
+    "tourUrl": "https://www.alliance.edu.in/campus-tour/asae.html"
+  },
+  {
+    "slug": "computing-block",
+    "name": "Computing Block",
+    "aliases": [
+      "ASAC",
+      "CSE Block",
+      "Alliance School of Advanced Computing"
+    ],
+    "category": "academic",
+    "description": "Alliance School of Advanced Computing: computer science, IT and data science.",
+    "tourUrl": "https://www.alliance.edu.in/campus-tour/asac.html"
+  },
+  {
+    "slug": "business-block",
+    "name": "Business Block",
+    "aliases": [
+      "ASOB",
+      "MBA Block",
+      "Alliance School of Business"
+    ],
+    "category": "academic",
+    "description": "Alliance School of Business: MBA, BBA and management programmes.",
+    "tourUrl": "https://www.alliance.edu.in/campus-tour/asob.html"
+  },
+  {
+    "slug": "law-block",
+    "name": "Law Block",
+    "aliases": [
+      "ASOL",
+      "Alliance School of Law"
+    ],
+    "category": "academic",
+    "description": "Alliance School of Law: undergraduate and postgraduate law programmes.",
+    "tourUrl": "https://www.alliance.edu.in/campus-tour/asol.html"
+  },
+  {
+    "slug": "liberal-arts-block",
+    "name": "Liberal Arts Block",
+    "aliases": [
+      "ASLA",
+      "Alliance School of Liberal Arts"
+    ],
+    "category": "academic",
+    "description": "Alliance School of Liberal Arts: humanities and social sciences.",
+    "tourUrl": "https://www.alliance.edu.in/campus-tour/asla.html"
+  },
+  {
+    "slug": "sciences-block",
+    "name": "Sciences Block",
+    "aliases": [
+      "ASOS",
+      "Alliance School of Sciences"
+    ],
+    "category": "academic",
+    "description": "Alliance School of Sciences: physics, chemistry and biology.",
+    "tourUrl": "https://www.alliance.edu.in/campus-tour/asos.html"
+  },
+  {
+    "slug": "design-block",
+    "name": "Design Block",
+    "aliases": [
+      "ASOD",
+      "Alliance School of Design"
+    ],
+    "category": "academic",
+    "description": "Alliance School of Design: product design and visual arts.",
+    "tourUrl": "https://www.alliance.edu.in/campus-tour/asod.html"
+  },
+  {
+    "slug": "economics-block",
+    "name": "Economics Block",
+    "aliases": [
+      "ASOE",
+      "Alliance School of Economics"
+    ],
+    "category": "academic",
+    "description": "Alliance School of Economics: economics, finance and policy.",
+    "tourUrl": "https://www.alliance.edu.in/campus-tour/asoe.html"
+  },
+  {
+    "slug": "film-and-media-block",
+    "name": "Film & Media Block",
+    "aliases": [
+      "ASOFM"
+    ],
+    "category": "academic",
+    "description": "Alliance School of Film and Media: film, journalism and communication.",
+    "tourUrl": "https://www.alliance.edu.in/campus-tour/asofm.html"
+  },
+  {
+    "slug": "arts-block",
+    "name": "Arts Block",
+    "aliases": [
+      "ASOPVCA",
+      "Performing Arts"
+    ],
+    "category": "academic",
+    "description": "Performing and visual creative arts.",
+    "tourUrl": "https://www.alliance.edu.in/campus-tour/asopvca.html"
+  },
+  {
+    "slug": "admin-block",
+    "name": "Admin Block",
+    "aliases": [
+      "Administrative Block",
+      "Admissions Office"
+    ],
+    "category": "facility",
+    "description": "Administration, admissions and student services.",
+    "tourUrl": "https://www.alliance.edu.in/campus-tour/allianceuniversity.html"
+  },
+  {
+    "slug": "library",
+    "name": "Library",
+    "aliases": [
+      "Central Library"
+    ],
+    "category": "facility",
+    "description": "Main campus library.",
+    "tourUrl": "https://www.alliance.edu.in/campus-tour/allianceuniversity.html"
+  },
+  {
+    "slug": "auditorium",
+    "name": "Auditorium",
+    "aliases": [],
+    "category": "facility",
+    "description": "Venue for large events."
+  },
+  {
+    "slug": "main-gate",
+    "name": "Main Gate",
+    "aliases": [
+      "Entrance"
+    ],
+    "category": "entrance",
+    "description": "Main campus entrance and security."
+  },
+  {
+    "slug": "hostel",
+    "name": "Hostel",
+    "aliases": [
+      "Hostels"
+    ],
+    "category": "residence",
+    "description": "On-campus student accommodation."
+  },
+  {
+    "slug": "sports-complex",
+    "name": "Sports Complex",
+    "aliases": [
+      "Gym"
+    ],
+    "category": "sports",
+    "description": "Gym, courts and fitness centre."
+  },
+  {
+    "slug": "food-court",
+    "name": "Food Court",
+    "aliases": [
+      "Canteen"
+    ],
+    "category": "dining",
+    "description": "Multi-cuisine food court."
+  },
+  {
+    "slug": "aromas-cafe",
+    "name": "Aromas Café",
+    "aliases": [],
+    "category": "dining",
+    "description": "Coffee, other drinks and light snacks."
+  },
+  {
+    "slug": "ananta-ahaar",
+    "name": "Ananta Ahaar",
+    "aliases": [],
+    "category": "dining",
+    "description": "South Indian meals and daily specials."
+  },
+  {
+    "slug": "nescafe",
+    "name": "Nescafé",
+    "aliases": [
+      "Nescafe"
+    ],
+    "category": "dining",
+    "description": "Coffee and snacks kiosk."
+  },
+  {
+    "slug": "al-freshco",
+    "name": "Al Freshco",
+    "aliases": [],
+    "category": "dining",
+    "description": "Juices, salads and light food."
+  },
+  {
+    "slug": "amul",
+    "name": "Amul",
+    "aliases": [],
+    "category": "dining",
+    "description": "Ice cream and dairy kiosk."
+  },
+  {
+    "slug": "department-store",
+    "name": "Department Store",
+    "aliases": [
+      "Dept. Store",
+      "Shop"
+    ],
+    "category": "facility",
+    "description": "Daily essentials and snacks near the hostels."
+  }
+]

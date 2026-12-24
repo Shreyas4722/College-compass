@@ -1,28 +1,32 @@
-import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
-import './theme.css';
-import './App.css';
-import Navbar from './components/Navbar';
-import Cursor from './components/Cursor';
-import Home from './pages/Home';
-import Search from './pages/Search';
-import Faculty from './pages/Faculty';
-import Navigate from './pages/Navigate';
-import About from './pages/About';
+import { lazy, Suspense } from 'react'
+import { Link, Navigate, NavLink, Route, Routes } from 'react-router-dom'
+import MapPage from './pages/MapPage'
+
+const FacultyPage = lazy(() => import('./pages/FacultyPage'))
+const AboutPage = lazy(() => import('./pages/AboutPage'))
+const AdminPage = lazy(() => import('./pages/AdminPage'))
 
 export default function App() {
   return (
-    <Router>
-      <Cursor />
-      <div style={{ display: 'flex', flexDirection: 'column', minHeight: '100vh' }}>
-        <Navbar />
+    <div className="app">
+      <header className="topbar">
+        <Link to="/" className="brand"><img src="/icon.svg" alt="" width="28" height="28" />College Compass</Link>
+        <nav aria-label="Main">
+          <NavLink to="/" end>Map</NavLink>
+          <NavLink to="/faculty">Faculty</NavLink>
+          <NavLink to="/about">About</NavLink>
+        </nav>
+      </header>
+      <Suspense fallback={<p className="notice">Loading…</p>}>
         <Routes>
-          <Route path="/" element={<Home />} />
-          <Route path="/search" element={<Search />} />
-          <Route path="/faculty" element={<Faculty />} />
-          <Route path="/navigate" element={<Navigate />} />
-          <Route path="/about" element={<About />} />
+          <Route path="/" element={<MapPage />} />
+          <Route path="/faculty" element={<FacultyPage />} />
+          <Route path="/about" element={<AboutPage />} />
+          <Route path="/admin" element={<AdminPage />} />
+          {/* v1 addresses, and anything unknown */}
+          <Route path="*" element={<Navigate to="/" replace />} />
         </Routes>
-      </div>
-    </Router>
-  );
+      </Suspense>
+    </div>
+  )
 }

@@ -1,15 +1,39 @@
 import { defineConfig } from 'vite'
 import react from '@vitejs/plugin-react'
+import { VitePWA } from 'vite-plugin-pwa'
+
+const api = process.env.API_PROXY || 'http://localhost:5000'
+const proxy = { '/api': { target: api, changeOrigin: true } }
 
 export default defineConfig({
-  plugins: [react()],
-  server: {
-    port: 3000,
-    proxy: {
-      '/api': {
-        target: process.env.VITE_API_URL || 'http://localhost:5001',
-        changeOrigin: true
-      }
-    }
-  }
+  plugins: [
+    react(),
+    VitePWA({
+      registerType: 'autoUpdate',
+      manifest: {
+        name: 'College Compass',
+        short_name: 'Compass',
+        description: 'Find your way around Alliance University',
+        theme_color: '#7b0c0c',
+        background_color: '#ffffff',
+        display: 'standalone',
+        icons: [{ src: '/icon.svg', sizes: 'any', type: 'image/svg+xml', purpose: 'any' }],
+      },
+      workbox: {
+        globPatterns: ['**/*.{js,css,html,svg,woff2}'],
+        navigateFallbackDenylist: [/^\/api\//],
+        runtimeCaching: [
+          {
+            // Places, faculty and the campus map stay readable offline after one visit.
+            // Routes are left out: their URLs can hold the visitor's position.
+            urlPattern: ({ url }) => /^\/api\/(places|faculty|map)$/.test(url.pathname),
+            handler: 'StaleWhileRevalidate',
+            options: { cacheName: 'campus-data', cacheableResponse: { statuses: [200] } },
+          },
+        ],
+      },
+    }),
+  ],
+  server: { port: 3000, proxy },
+  preview: { port: 3000, proxy },
 })

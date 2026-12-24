@@ -1,0 +1,1568 @@
+[
+  {
+    "slug": "dr-anirudh-sridhar",
+    "name": "Dr. Anirudh Sridhar",
+    "role": "Dean of Thought Leadership",
+    "department": "Liberal Arts",
+    "degree": "D.Phil. in English",
+    "university": "University of Oxford",
+    "photoUrl": "https://www.alliance.edu.in/uploads/faculty_image/dr-anirudh-sridhar-v1.webp"
+  },
+  {
+    "slug": "dr-pravin-rameshwarji-bhansali",
+    "name": "Dr. Pravin Rameshwarji Bhansali",
+    "role": "Professor",
+    "department": "Science",
+    "degree": "Post Doc. in Medicinal Chemistry",
+    "university": "Johns Hopkins University, USA",
+    "photoUrl": "https://www.alliance.edu.in/uploads/faculty_image/dr-pravin-r-bhansali.webp"
+  },
+  {
+    "slug": "dr-vivek-v",
+    "name": "Dr. Vivek V",
+    "role": "Professor and Deputy Director",
+    "department": "Engineering",
+    "degree": "Ph.D. in Computer Science and Engineering",
+    "university": "National University of Singapore (NUS)",
+    "photoUrl": "https://www.alliance.edu.in/uploads/faculty_image/dr-vivek-v.webp"
+  },
+  {
+    "slug": "dr-sunanda-roy",
+    "name": "Dr. Sunanda Roy",
+    "role": "Associate Professor",
+    "department": "Engineering",
+    "degree": "Ph.D. in Mechanical Engineering",
+    "university": "Nanyang Technological University & MIT, USA",
+    "photoUrl": "https://www.alliance.edu.in/uploads/faculty_image/dr-sunanda-roy.jpg"
+  },
+  {
+    "slug": "dr-radhika-chandankere",
+    "name": "Dr. Radhika Chandankere",
+    "role": "Associate Professor",
+    "department": "Science",
+    "degree": "Ph.D. in Environmental Science and Engineering",
+    "university": "University of Science and Technology Beijing",
+    "photoUrl": "https://www.alliance.edu.in/uploads/faculty_image/dr-radhika-chandankere.webp"
+  },
+  {
+    "slug": "dr-pratima-verma",
+    "name": "Dr. Pratima Verma",
+    "role": "Professor & Area Chair – HRM",
+    "department": "Management",
+    "degree": "Post Doc in Business Ethics",
+    "university": "Stockholm University",
+    "photoUrl": "https://www.alliance.edu.in/uploads/faculty_image/dr-pratima-verma.jpg"
+  },
+  {
+    "slug": "dr-shamim-s-mondal",
+    "name": "Dr. Shamim S. Mondal",
+    "role": "Professor & Program Director, MA Economics",
+    "department": "Economics",
+    "degree": "Ph.D. in Macroeconomics and Labour Economics",
+    "university": "University of Rochester, USA",
+    "photoUrl": "https://www.alliance.edu.in/uploads/faculty_image/dr-shamim-s-mondal-1.webp"
+  },
+  {
+    "slug": "dr-mukta-mukherjee",
+    "name": "Dr. Mukta Mukherjee",
+    "role": "Assistant Professor",
+    "department": "Economics",
+    "degree": "Ph.D. in Economics",
+    "university": "Syracuse University, USA",
+    "photoUrl": "https://www.alliance.edu.in/uploads/faculty_image/Dr-Mukta-Mukherjee-03-Sep-2021.jpg"
+  },
+  {
+    "slug": "dr-jimin-george",
+    "name": "Dr. Jimin George",
+    "role": "Assistant Professor",
+    "department": "Science",
+    "degree": "Ph.D. in Physics",
+    "university": "State University of New York at Buffalo",
+    "photoUrl": "https://www.alliance.edu.in/uploads/faculty_image/dr-jimin-george-v1.webp"
+  },
+  {
+    "slug": "dr-anupam-tyagi",
+    "name": "Dr. Anupam Tyagi",
+    "role": "Professor",
+    "department": "Economics",
+    "degree": "Ph.D. in Economics",
+    "university": "University of Utah, USA",
+    "photoUrl": "https://www.alliance.edu.in/uploads/faculty_image/dr-anupam-tyagi.webp"
+  },
+  {
+    "slug": "dr-suvarna-ramachandran",
+    "name": "Dr. Suvarna Ramachandran",
+    "role": "Assistant Professor",
+    "department": "Science",
+    "degree": "Ph.D. in Physics",
+    "university": "University of Kentucky, USA",
+    "photoUrl": "https://www.alliance.edu.in/uploads/faculty_image/dr-suvarna-ramachandran-1.webp"
+  },
+  {
+    "slug": "dr-sumita-datta",
+    "name": "Dr. Sumita Datta",
+    "role": "Associate Professor",
+    "department": "Mathematics",
+    "degree": "Ph.D. in Mathematical Sciences",
+    "university": "University of Texas at Arlington, USA",
+    "photoUrl": "https://www.alliance.edu.in/uploads/faculty_image/dr-sumita-datta.jpg"
+  },
+  {
+    "slug": "dr-srikanth-itapu",
+    "name": "Dr. Srikanth Itapu",
+    "role": "Associate Professor & International Relations Coordinator",
+    "department": "Engineering",
+    "degree": "Ph.D. in Engineering",
+    "university": "The University of Toledo, USA",
+    "photoUrl": "https://www.alliance.edu.in/uploads/faculty_image/dr-itapu-srikanth.jpg"
+  },
+  {
+    "slug": "dr-julien-paret",
+    "name": "Dr. Julien Paret",
+    "role": "Assistant Professor & Director ACES & HOD Political Science",
+    "department": "Liberal Arts",
+    "degree": "Ph.D. in Post-Soviet Studies",
+    "university": "National Institute for Oriental Languages, Paris",
+    "photoUrl": "https://www.alliance.edu.in/uploads/faculty_image/dr-julien-paret.jpg"
+  },
+  {
+    "slug": "dr-sarit-maitra",
+    "name": "Dr. Sarit Maitra",
+    "role": "Professor",
+    "department": "Engineering",
+    "degree": "Ph.D. in Information Technology",
+    "university": "Universiti Teknologi Petronas, Malaysia",
+    "photoUrl": "https://www.alliance.edu.in/uploads/faculty_image/dr-sarit-maitra-25-03-2022.jpg"
+  },
+  {
+    "slug": "dr-mithun-hanumesh",
+    "name": "Dr. Mithun Hanumesh",
+    "role": "Assistant Professor",
+    "department": "Engineering",
+    "degree": "Ph.D. in Green Roofs",
+    "university": "University of Lorraine, France",
+    "photoUrl": "https://www.alliance.edu.in/uploads/faculty_image/dr-mithun-hanumesh.jpg"
+  },
+  {
+    "slug": "dr-mohit-hemanth-kumar",
+    "name": "Dr. Mohit Hemanth Kumar",
+    "role": "Assistant Professor & Associate Director CoE (IPR Cell)",
+    "department": "Engineering",
+    "degree": "Post Doc. in Materials and Production Engineering",
+    "university": "TGGS, King Mongkut's University, Thailand",
+    "photoUrl": "https://www.alliance.edu.in/uploads/faculty_image/dr-mohit-hemanth-kumar-1.webp"
+  },
+  {
+    "slug": "dr-shamik-chakravarty",
+    "name": "Dr. Shamik Chakravarty",
+    "role": "Assistant Professor",
+    "department": "Liberal Arts",
+    "degree": "Ph.D. in Philosophy",
+    "university": "Lingnan University, Hong Kong",
+    "photoUrl": "https://www.alliance.edu.in/uploads/faculty_image/dr-shamik-chakravarty.jpg"
+  },
+  {
+    "slug": "dr-ajam-shaikh",
+    "name": "Dr. Ajam Shaikh",
+    "role": "Assistant Professor",
+    "department": "Science",
+    "degree": "Ph.D. in Organic Chemistry",
+    "university": "National Dong Hwa University, Taiwan",
+    "photoUrl": "https://www.alliance.edu.in/uploads/faculty_image/dr-ajam-shaikh-v1.webp"
+  },
+  {
+    "slug": "dr-ggs-pradeep",
+    "name": "Dr. GGS Pradeep",
+    "role": "Professor",
+    "department": "Engineering",
+    "degree": "Post Doc in Computer Science (Machine Learning)",
+    "university": "University of South Florida, USA",
+    "photoUrl": "https://www.alliance.edu.in/uploads/faculty_image/dr-ggs-pradeep-1.webp"
+  },
+  {
+    "slug": "dr-ray-titus",
+    "name": "Dr. Ray Titus",
+    "role": "Pro Vice-Chancellor & Dean, ASOB",
+    "department": "Management",
+    "degree": "DBA in Management",
+    "university": "Swiss Management Centre, Switzerland",
+    "photoUrl": "https://www.alliance.edu.in/uploads/faculty_image/dr-ray-titus-v1.webp"
+  },
+  {
+    "slug": "dr-jaya-ganesan",
+    "name": "Dr. Jaya Ganesan",
+    "role": "Professor",
+    "department": "Management",
+    "degree": "Ph.D. in Management",
+    "university": "Multimedia University, Malaysia",
+    "photoUrl": "https://www.alliance.edu.in/uploads/faculty_image/dr-jaya-ganesan.jpg"
+  },
+  {
+    "slug": "dr-g-ramana-murthy",
+    "name": "Dr. G. Ramana Murthy",
+    "role": "Professor & Program Director - Ph.D.",
+    "department": "Engineering",
+    "degree": "Ph.D. in Engineering",
+    "university": "Multimedia University, Malaysia",
+    "photoUrl": "https://www.alliance.edu.in/uploads/faculty_image/dr-g-ramana-murthy.jpg"
+  },
+  {
+    "slug": "dr-mojgan-jahanara",
+    "name": "Dr. Mojgan Jahanara",
+    "role": "Professor",
+    "department": "Design",
+    "degree": "Ph.D. in Design Theory and Visual Communication",
+    "university": "Kobe Design University, Japan",
+    "photoUrl": "https://www.alliance.edu.in/uploads/faculty_image/dr-mojgan-jahanara-v1.webp"
+  },
+  {
+    "slug": "dr-alick-rabson-gumbo",
+    "name": "Dr. Alick Rabson Gumbo",
+    "role": "Professor",
+    "department": "Management",
+    "degree": "Ph.D. in Business Management",
+    "university": "Copperbelt University",
+    "photoUrl": "https://www.alliance.edu.in/uploads/faculty_image/dr-alick-rabson-gumbo.webp"
+  },
+  {
+    "slug": "dr-neetu-talreja",
+    "name": "Dr. Neetu Talreja",
+    "role": "Associate Professor",
+    "department": "Science",
+    "degree": "Post Doc in Chemistry",
+    "university": "Gachon University, South Korea",
+    "photoUrl": "https://www.alliance.edu.in/uploads/faculty_image/dr-neetu-talreja-25-03-2022.jpg"
+  },
+  {
+    "slug": "dr-james-p-welch",
+    "name": "Dr. James P Welch",
+    "role": "Professor",
+    "department": "Law",
+    "degree": "Ph.D. in International Law",
+    "university": "Leiden University",
+    "photoUrl": "https://www.alliance.edu.in/uploads/faculty_image/dr-james-welch.webp"
+  },
+  {
+    "slug": "dr-chandra-shekhar-k-e",
+    "name": "Dr. Chandra Shekhar K E",
+    "role": "Professor & Associate Director – Academic Operations",
+    "department": "Design",
+    "degree": "Ph.D. in Fashion Retail Management",
+    "university": "Prescott University",
+    "photoUrl": "https://www.alliance.edu.in/uploads/faculty_image/dr-chandra-shekhar-k-e.jpg"
+  },
+  {
+    "slug": "mr-harsh-maheshwari",
+    "name": "Mr. Harsh Maheshwari",
+    "role": "Assistant Professor",
+    "department": "Management",
+    "degree": "Master's in Business Administration",
+    "university": "Brandeis University",
+    "photoUrl": "https://www.alliance.edu.in/uploads/faculty_image/mr-harsh-maheshwari.webp"
+  },
+  {
+    "slug": "dr-george-easaw",
+    "name": "Dr. George Easaw",
+    "role": "Professor",
+    "department": "Management",
+    "degree": "Ph.D. in Management",
+    "university": "IIT Bombay",
+    "photoUrl": "https://www.alliance.edu.in/uploads/faculty_image/dr-george-easaw-v1.webp"
+  },
+  {
+    "slug": "dr-priyanka-biswas",
+    "name": "Dr. Priyanka Biswas",
+    "role": "Assistant Professor",
+    "department": "Science",
+    "degree": "Post Doc. in Physical Sciences",
+    "university": "IIT Madras",
+    "photoUrl": "https://www.alliance.edu.in/uploads/faculty_image/dr-priyanka-biswas.jpg"
+  },
+  {
+    "slug": "dr-harinath-aireddy",
+    "name": "Dr. Harinath Aireddy",
+    "role": "Associate Professor & Director CoE (Additive Manufacturing)",
+    "department": "Science",
+    "degree": "Ph.D. in Physics",
+    "university": "IIT Kharagpur",
+    "photoUrl": "https://www.alliance.edu.in/uploads/faculty_image/dr-harinath-aireddy-1.webp"
+  },
+  {
+    "slug": "dr-v-thiruvengadam",
+    "name": "Dr. V. Thiruvengadam",
+    "role": "Assistant Professor",
+    "department": "Science",
+    "degree": "Ph.D. in Magnetic Nanocomposites",
+    "university": "IIT Bombay",
+    "photoUrl": "https://www.alliance.edu.in/uploads/faculty_image/dr-v-thiruvengadam-v1.webp"
+  },
+  {
+    "slug": "dr-athul-joseph",
+    "name": "Dr. Athul Joseph",
+    "role": "Assistant Professor",
+    "department": "Engineering",
+    "degree": "Ph.D. in Aerospace Engineering",
+    "university": "IISc, Bangalore",
+    "photoUrl": "https://www.alliance.edu.in/uploads/faculty_image/dr-athul-joseph.jpg"
+  },
+  {
+    "slug": "dr-vivekanand",
+    "name": "Dr. Vivekanand",
+    "role": "Professor & Program Director - Ph.D.",
+    "department": "Management",
+    "degree": "Ph.D. in Management",
+    "university": "IIT Bombay",
+    "photoUrl": "https://www.alliance.edu.in/uploads/faculty_image/dr-vivekanand-g.jpg"
+  },
+  {
+    "slug": "dr-sandip-debnath",
+    "name": "Dr. Sandip Debnath",
+    "role": "Assistant Professor",
+    "department": "Liberal Arts",
+    "degree": "Ph.D. in Literature",
+    "university": "IIT Delhi",
+    "photoUrl": "https://www.alliance.edu.in/uploads/faculty_image/dr-sandip-debnath.jpg"
+  },
+  {
+    "slug": "dr-ravi-chakraborty",
+    "name": "Dr. Ravi Chakraborty",
+    "role": "Assistant Professor & Director - Communication for Liberal Arts",
+    "department": "Liberal Arts",
+    "degree": "Ph.D. in Humanities & Social Sciences",
+    "university": "IIT Delhi",
+    "photoUrl": "https://www.alliance.edu.in/uploads/faculty_image/dr-ravi-chakraborty-1.webp"
+  },
+  {
+    "slug": "dr-v-j-byra-reddy",
+    "name": "Dr. V. J. Byra Reddy",
+    "role": "Professor & Dean – Academic Affairs",
+    "department": "Management",
+    "degree": "Ph.D. in Business Administration",
+    "university": "Mangalore University",
+    "photoUrl": "https://www.alliance.edu.in/uploads/faculty_image/dr-byra-reddy.webp"
+  },
+  {
+    "slug": "dr-chandni-pathak",
+    "name": "Dr. Chandni Pathak",
+    "role": "Assistant Professor",
+    "department": "Science",
+    "degree": "Ph.D. in Chemistry",
+    "university": "IIT Bombay",
+    "photoUrl": "https://www.alliance.edu.in/uploads/faculty_image/dr-chandni-pathak-17-02-2022.jpg"
+  },
+  {
+    "slug": "dr-srashti-dwivedi",
+    "name": "Dr. Srashti Dwivedi",
+    "role": "Assistant Professor",
+    "department": "Mathematics",
+    "degree": "Ph.D. in Mathematics",
+    "university": "IIT Delhi",
+    "photoUrl": "https://www.alliance.edu.in/uploads/faculty_image/dr-srashti-dwivedi.jpg"
+  },
+  {
+    "slug": "dr-syed-alay-hashim",
+    "name": "Dr. Syed Alay Hashim",
+    "role": "Associate Professor & Director CoE (Propulsion Systems)",
+    "department": "Engineering",
+    "degree": "Ph.D. in Aerospace Engineering",
+    "university": "IIT Kharagpur",
+    "photoUrl": "https://www.alliance.edu.in/uploads/faculty_image/dr-syed-alay-hashim.jpg"
+  },
+  {
+    "slug": "dr-rima-namhata",
+    "name": "Dr. Rima Namhata",
+    "role": "Assistant Professor",
+    "department": "Liberal Arts",
+    "degree": "Ph.D. in Fiction Studies",
+    "university": "IIT Kharagpur",
+    "photoUrl": "https://www.alliance.edu.in/uploads/faculty_image/dr-rima-namhata-25-03-2022.jpg"
+  },
+  {
+    "slug": "dr-jineesh-ag",
+    "name": "Dr. Jineesh AG",
+    "role": "Associate Professor",
+    "department": "Science",
+    "degree": "Ph.D. in Polymer Science and Technology",
+    "university": "IIT Kharagpur",
+    "photoUrl": "https://www.alliance.edu.in/uploads/faculty_image/dr-jineesh-ag-v1.webp"
+  },
+  {
+    "slug": "dr-gaurav-kumar",
+    "name": "Dr. Gaurav Kumar",
+    "role": "Associate Professor & HOD (In-Charge)",
+    "department": "Engineering",
+    "degree": "Ph.D. in Electronics and Communication Engineering",
+    "university": "IIT Roorkee",
+    "photoUrl": "https://www.alliance.edu.in/uploads/faculty_image/dr-gaurav-kumar.jpg"
+  },
+  {
+    "slug": "dr-atul",
+    "name": "Dr. Atul",
+    "role": "Associate Professor & Ph.D. Program Coordinator",
+    "department": "Engineering",
+    "degree": "Ph.D. in Mechanical Engineering",
+    "university": "IIT (ISM) Dhanbad",
+    "photoUrl": "https://www.alliance.edu.in/uploads/faculty_image/dr-atul.jpg"
+  },
+  {
+    "slug": "dr-aparna-choudhary",
+    "name": "Dr. Aparna Choudhary",
+    "role": "Associate Professor",
+    "department": "Management",
+    "degree": "Ph.D. in Management",
+    "university": "IIT (ISM) Dhanbad",
+    "photoUrl": "https://www.alliance.edu.in/uploads/faculty_image/aparna-choudhary.jpg"
+  },
+  {
+    "slug": "dr-satya-prakash",
+    "name": "Dr. Satya Prakash",
+    "role": "Assistant Professor",
+    "department": "Engineering",
+    "degree": "Ph.D. in Mechanical Engineering",
+    "university": "IIT (ISM), Dhanbad",
+    "photoUrl": "https://www.alliance.edu.in/uploads/faculty_image/dr-satya-prakash.jpg"
+  },
+  {
+    "slug": "dr-soni",
+    "name": "Dr. Soni",
+    "role": "Assistant Professor",
+    "department": "Science",
+    "degree": "Ph.D. in Physics",
+    "university": "IIT (ISM), Dhanbad",
+    "photoUrl": "https://www.alliance.edu.in/uploads/faculty_image/dr-soni.webp"
+  },
+  {
+    "slug": "dr-manish-chaudhary",
+    "name": "Dr. Manish Chaudhary",
+    "role": "Assistant Professor",
+    "department": "Mathematics",
+    "degree": "Ph.D. in Mathematics",
+    "university": "IIT (ISM) Dhanbad",
+    "photoUrl": "https://www.alliance.edu.in/uploads/faculty_image/dr-manish-chaudhary-v1.webp"
+  },
+  {
+    "slug": "dr-vivek-mishra",
+    "name": "Dr. Vivek Mishra",
+    "role": "Associate Professor - Pure and Applied Mathematics",
+    "department": "Mathematics",
+    "degree": "Ph.D. in Applied Mathematics",
+    "university": "IIT (BHU) Varanasi",
+    "photoUrl": "https://www.alliance.edu.in/uploads/faculty_image/dr-vivek-mishra-v1.webp"
+  },
+  {
+    "slug": "dr-vivekanand-mishra",
+    "name": "Dr. Vivekanand Mishra",
+    "role": "Professor",
+    "department": "Science",
+    "degree": "Ph.D. in Physics",
+    "university": "Banaras Hindu University",
+    "photoUrl": "https://www.alliance.edu.in/uploads/faculty_image/dr-vivekanand-mishra-v1.webp"
+  },
+  {
+    "slug": "dr-sanjay-kumar-pandey",
+    "name": "Dr. Sanjay Kumar Pandey",
+    "role": "Professor",
+    "department": "Law",
+    "degree": "Ph.D. in Law",
+    "university": "Banaras Hindu University",
+    "photoUrl": "https://www.alliance.edu.in/uploads/faculty_image/dr-sanjay-kumar-pandey-v1.webp"
+  },
+  {
+    "slug": "dr-tosendra-dwivedi",
+    "name": "Dr. Tosendra Dwivedi",
+    "role": "Professor",
+    "department": "Liberal Arts",
+    "degree": "Ph.D. in Social Psychology",
+    "university": "Banaras Hindu University",
+    "photoUrl": "https://www.alliance.edu.in/uploads/faculty_image/dr-tosendra-dwivedi.webp"
+  },
+  {
+    "slug": "dr-mousumi-karmakar",
+    "name": "Dr. Mousumi Karmakar",
+    "role": "Assistant Professor",
+    "department": "Engineering",
+    "degree": "Ph.D. in Computer Science and Engineering",
+    "university": "Banaras Hindu University",
+    "photoUrl": "https://www.alliance.edu.in/uploads/faculty_image/dr-mousumi-karmakar.jpg"
+  },
+  {
+    "slug": "dr-mamta-kumari",
+    "name": "Dr. Mamta Kumari",
+    "role": "Assistant Professor",
+    "department": "Economics",
+    "degree": "Ph.D. in Economics",
+    "university": "IIT Patna",
+    "photoUrl": "https://www.alliance.edu.in/uploads/faculty_image/dr-mamta-kumari.jpg"
+  },
+  {
+    "slug": "dr-abhay-gupta",
+    "name": "Dr. Abhay Gupta",
+    "role": "Assistant Professor",
+    "department": "Engineering",
+    "degree": "Ph.D. in Mechanical Engineering",
+    "university": "IIT Guwahati",
+    "photoUrl": "https://www.alliance.edu.in/uploads/faculty_image/dr-abhay-gupta-v1.webp"
+  },
+  {
+    "slug": "dr-munmi-saikia",
+    "name": "Dr. Munmi Saikia",
+    "role": "Assistant Professor",
+    "department": "Economics",
+    "degree": "Ph.D. in Economics",
+    "university": "IIT Guwahati",
+    "photoUrl": "https://www.alliance.edu.in/uploads/faculty_image/dr-munmi-saikia.jpg"
+  },
+  {
+    "slug": "dr-manu-sharma",
+    "name": "Dr. Manu Sharma",
+    "role": "Assistant Professor",
+    "department": "Economics",
+    "degree": "Ph.D. in Economics",
+    "university": "BITS Pilani",
+    "photoUrl": "https://www.alliance.edu.in/uploads/faculty_image/dr-manu-sharma-1.webp"
+  },
+  {
+    "slug": "dr-sumant-kumar",
+    "name": "Dr. Sumant Kumar",
+    "role": "Associate Professor",
+    "department": "Liberal Arts",
+    "degree": "Ph.D. in West Asian Studies",
+    "university": "Jawaharlal Nehru University",
+    "photoUrl": "https://www.alliance.edu.in/uploads/faculty_image/dr-sumant-kumar.jpg"
+  },
+  {
+    "slug": "dr-devanjan-khuntia",
+    "name": "Dr. Devanjan Khuntia",
+    "role": "Assistant Professor",
+    "department": "Liberal Arts",
+    "degree": "Ph.D. in Sociology",
+    "university": "Jawaharlal Nehru University",
+    "photoUrl": "https://www.alliance.edu.in/uploads/faculty_image/dr-devanjan-khuntia.webp"
+  },
+  {
+    "slug": "dr-showkat-ahmad-wani",
+    "name": "Dr. Showkat Ahmad Wani",
+    "role": "Associate Professor",
+    "department": "Law",
+    "degree": "Ph.D. in Constitutional Law",
+    "university": "Aligarh Muslim University",
+    "photoUrl": "https://www.alliance.edu.in/uploads/faculty_image/dr-showkat-ahmad-wani.webp"
+  },
+  {
+    "slug": "dr-ramanna-shetty",
+    "name": "Dr. Ramanna Shetty",
+    "role": "Professor & Interim Director",
+    "department": "Management",
+    "degree": "Ph.D. in Management",
+    "university": "NIT Karnataka, Surathkal",
+    "photoUrl": "https://www.alliance.edu.in/uploads/faculty_image/dr-ramanna-shetty.jpg"
+  },
+  {
+    "slug": "dr-chitrakara-hegde",
+    "name": "Dr. Chitrakara Hegde",
+    "role": "Professor",
+    "department": "Science",
+    "degree": "Ph.D. in Chemistry",
+    "university": "NIT Karnataka, Surathkal",
+    "photoUrl": "https://www.alliance.edu.in/uploads/faculty_image/dr-chitrakara-hegde.jpg"
+  },
+  {
+    "slug": "dr-saswati-debnath",
+    "name": "Dr. Saswati Debnath",
+    "role": "Associate Professor",
+    "department": "Engineering",
+    "degree": "Ph.D. in Computer Science and Engineering",
+    "university": "NIT Silchar",
+    "photoUrl": "https://www.alliance.edu.in/uploads/faculty_image/dr-saswati-debnath.jpg"
+  },
+  {
+    "slug": "dr-saikiran-n",
+    "name": "Dr. Saikiran N",
+    "role": "Assistant Professor",
+    "department": "Management",
+    "degree": "Ph.D. in Marketing Analytics",
+    "university": "NIT Tiruchirappalli",
+    "photoUrl": "https://www.alliance.edu.in/uploads/faculty_image/dr-saikiran-n-1.webp"
+  },
+  {
+    "slug": "dr-ramakrishna-salagrama",
+    "name": "Dr. Ramakrishna Salagrama",
+    "role": "Assistant Professor & Program Director - UG",
+    "department": "Management",
+    "degree": "Ph.D. in Management",
+    "university": "IIM Raipur",
+    "photoUrl": "https://www.alliance.edu.in/uploads/faculty_image/dr-ramakrishna-salagrama-v1.webp"
+  },
+  {
+    "slug": "dr-liju-jacob-kuriakose",
+    "name": "Dr. Liju Jacob Kuriakose",
+    "role": "Associate Professor & Assistant Dean & HOD",
+    "department": "Liberal Arts",
+    "degree": "Ph.D. in English",
+    "university": "NIT Puducherry",
+    "photoUrl": "https://www.alliance.edu.in/uploads/faculty_image/dr-liju-jacob-kuriakose.jpg"
+  },
+  {
+    "slug": "dr-rashmi",
+    "name": "Dr. Rashmi",
+    "role": "Assistant Professor",
+    "department": "Science",
+    "degree": "Ph.D. in Physics",
+    "university": "NIT Kurukshetra",
+    "photoUrl": "https://www.alliance.edu.in/uploads/faculty_image/dr-rashmi-17-02-2022.jpg"
+  },
+  {
+    "slug": "dr-mukul-saxena",
+    "name": "Dr. Mukul Saxena",
+    "role": "Professor & Director - Centre for PG and Legal Studies",
+    "department": "Law",
+    "degree": "Ph.D. in Law",
+    "university": "Tata Institute of Social Sciences, Mumbai",
+    "photoUrl": "https://www.alliance.edu.in/uploads/faculty_image/mukul-saxena.webp"
+  },
+  {
+    "slug": "dr-vineetha-sivakumar",
+    "name": "Dr. Vineetha Sivakumar",
+    "role": "Associate Professor & Assistant Director – Ph.D",
+    "department": "Liberal Arts",
+    "degree": "Ph.D. in Social Sciences",
+    "university": "Tata Institute of Social Sciences",
+    "photoUrl": "https://www.alliance.edu.in/uploads/faculty_image/dr-vineetha-sivakumar.jpg"
+  },
+  {
+    "slug": "dr-divya-kalathingal",
+    "name": "Dr. Divya Kalathingal",
+    "role": "Assistant Professor",
+    "department": "Liberal Arts",
+    "degree": "Ph.D in Social Work",
+    "university": "Tata Institute of Social Sciences",
+    "photoUrl": "https://www.alliance.edu.in/uploads/faculty_image/dr-divya-k.webp"
+  },
+  {
+    "slug": "dr-maitreyee-das",
+    "name": "Dr. Maitreyee Das",
+    "role": "Associate Professor",
+    "department": "Management",
+    "degree": "Ph.D. in Management",
+    "university": "Indian Institute of Foreign Trade",
+    "photoUrl": "https://www.alliance.edu.in/uploads/faculty_image/dr-maitreyee-das.jpg"
+  },
+  {
+    "slug": "dr-jyotishkumar-parameswaranpillai",
+    "name": "Dr. Jyotishkumar Parameswaranpillai",
+    "role": "Professor & Director CoE (AU–STIC)",
+    "department": "Science",
+    "degree": "Post Doc. in Chemistry",
+    "university": "Leibniz Institute of Polymer Research, Germany",
+    "photoUrl": "https://www.alliance.edu.in/uploads/faculty_image/dr-jyotishkumar-parameswaranpillai-v1.webp"
+  },
+  {
+    "slug": "dr-astha-badjatia",
+    "name": "Dr. Astha Badjatia",
+    "role": "Assistant Professor & MBA Program Coordinator",
+    "department": "Management",
+    "degree": "Ph.D. in Management",
+    "university": "Devi Ahilya Vishwavidyalaya, Indore",
+    "photoUrl": "https://www.alliance.edu.in/uploads/faculty_image/dr-astha-badjatia.jpg"
+  },
+  {
+    "slug": "dr-vijay-bahadur",
+    "name": "Dr. Vijay Bahadur",
+    "role": "Associate Professor",
+    "department": "Science",
+    "degree": "Ph.D. in Chemistry",
+    "university": "University of Delhi",
+    "photoUrl": "https://www.alliance.edu.in/uploads/faculty_image/dr-vijay-bahadur-17-02-2022.jpg"
+  },
+  {
+    "slug": "dr-puja-raj",
+    "name": "Dr. Puja Raj",
+    "role": "Assistant Professor",
+    "department": "Liberal Arts",
+    "degree": "Ph.D. in Philosophy",
+    "university": "University of Delhi",
+    "photoUrl": "https://www.alliance.edu.in/uploads/faculty_image/prof-puja-raj-17-02-2022.jpg"
+  },
+  {
+    "slug": "dr-soumodip-sinha",
+    "name": "Dr. Soumodip Sinha",
+    "role": "Assistant Professor",
+    "department": "Liberal Arts",
+    "degree": "Ph.D. in Sociology",
+    "university": "University of Delhi",
+    "photoUrl": "https://www.alliance.edu.in/uploads/faculty_image/dr-soumodip-sinha-v1.webp"
+  },
+  {
+    "slug": "dr-raja-munusamy",
+    "name": "Dr. Raja Munusamy",
+    "role": "Associate Professor",
+    "department": "Engineering",
+    "degree": "Ph.D. in Aerospace Engineering",
+    "university": "University of Petroleum and Energy Studies",
+    "photoUrl": "https://www.alliance.edu.in/uploads/faculty_image/dr-raja-munusamy-v1.webp"
+  },
+  {
+    "slug": "dr-chitra-kiran-n",
+    "name": "Dr. Chitra Kiran N",
+    "role": "Professor",
+    "department": "Engineering",
+    "degree": "Ph.D. in Electronics & Communication Engineering",
+    "university": "Bangalore University",
+    "photoUrl": "https://www.alliance.edu.in/uploads/faculty_image/dr-chitra-kiran-n.jpg"
+  },
+  {
+    "slug": "dr-safika-praveen-sheikh",
+    "name": "Dr. Safika Praveen Sheikh",
+    "role": "Assistant Professor",
+    "department": "Management",
+    "degree": "Ph.D. in Financial Management",
+    "university": "Jamia Millia Islamia",
+    "photoUrl": "https://www.alliance.edu.in/uploads/faculty_image/dr-safika-praveen-sheikh-17-02-2022.jpg"
+  },
+  {
+    "slug": "dr-payel-dutta",
+    "name": "Dr. Payel Dutta",
+    "role": "Assistant Professor",
+    "department": "Economics",
+    "degree": "Ph.D. in Economics",
+    "university": "Vinoba Bhave University",
+    "photoUrl": "https://www.alliance.edu.in/uploads/faculty_image/prof-payel-dutta.jpg"
+  },
+  {
+    "slug": "dr-usha-arcot",
+    "name": "Dr. Usha Arcot",
+    "role": "Professor & Head of the Department of Pure and Applied Mathematics",
+    "department": "Mathematics",
+    "degree": "Post Doc Fellow in Applied Mathematics",
+    "university": "Srinivas University",
+    "photoUrl": "https://www.alliance.edu.in/uploads/faculty_image/dr-usha-arcot.jpg"
+  },
+  {
+    "slug": "dr-govardhana-reddy-h-g",
+    "name": "Dr. Govardhana Reddy H. G.",
+    "role": "Assistant Professor",
+    "department": "Mathematics",
+    "degree": "Ph.D. in Mathematics",
+    "university": "Visvesvaraya Technological University",
+    "photoUrl": "https://www.alliance.edu.in/uploads/faculty_image/dr-govardhana-reddy-h-g-17-02-2022.jpg"
+  },
+  {
+    "slug": "dr-v-shyam-kishore",
+    "name": "Dr. V. Shyam Kishore",
+    "role": "Professor & Associate Dean – Academic Affairs & Dean – Alliance School of Law",
+    "department": "Law",
+    "degree": "Ph.D. in Corporate Governance",
+    "university": "University of Madras",
+    "photoUrl": "https://www.alliance.edu.in/uploads/faculty_image/dr-v-shyam-kishore.jpg"
+  },
+  {
+    "slug": "dr-m-bina-celine-dorathy",
+    "name": "Dr. M Bina Celine Dorathy",
+    "role": "Professor",
+    "department": "Management",
+    "degree": "Ph.D. in Commerce",
+    "university": "University of Madras",
+    "photoUrl": "https://www.alliance.edu.in/uploads/faculty_image/dr-mbina-celine-dorathy-v1.webp"
+  },
+  {
+    "slug": "dr-devaiah-n-g",
+    "name": "Dr. Devaiah N. G.",
+    "role": "Professor & Program Director - UG",
+    "department": "Management",
+    "degree": "Ph.D. in Public Administration",
+    "university": "University of Madras",
+    "photoUrl": "https://www.alliance.edu.in/uploads/faculty_image/dr-devaiah-n-g-17-02-2022.jpg"
+  },
+  {
+    "slug": "dr-avijit-bakshi",
+    "name": "Dr. Avijit Bakshi",
+    "role": "Professor",
+    "department": "Management",
+    "degree": "Ph.D. in Business Administration",
+    "university": "University of Kalyani",
+    "photoUrl": "https://www.alliance.edu.in/uploads/faculty_image/dr-avijit-bakshi-1.webp"
+  },
+  {
+    "slug": "dr-sridhar-t",
+    "name": "Dr. Sridhar T.",
+    "role": "Professor & Director CoE (Robotics)",
+    "department": "Engineering",
+    "degree": "Ph.D. in Electrical & Electronics Engineering",
+    "university": "Visvesvaraya Technological University",
+    "photoUrl": "https://www.alliance.edu.in/uploads/faculty_image/dr-sridhar-t.jpg"
+  },
+  {
+    "slug": "dr-girish-b-m",
+    "name": "Dr. Girish B. M.",
+    "role": "Professor",
+    "department": "Engineering",
+    "degree": "Ph.D. in Mechanical Engineering",
+    "university": "University of Mysore",
+    "photoUrl": "https://www.alliance.edu.in/uploads/faculty_image/dr-girish-b-m.jpg"
+  },
+  {
+    "slug": "dr-divya-u",
+    "name": "Dr. Divya U",
+    "role": "Associate Professor",
+    "department": "Management",
+    "degree": "Ph.D. in Management",
+    "university": "University of Mysore",
+    "photoUrl": "https://www.alliance.edu.in/uploads/faculty_image/dr-divya-u.jpg"
+  },
+  {
+    "slug": "dr-prakash-kanive",
+    "name": "Dr. Prakash Kanive",
+    "role": "Professor & School Blended Learning Coordinator",
+    "department": "Law",
+    "degree": "Ph.D. in Law",
+    "university": "Karnataka State Law University",
+    "photoUrl": "https://www.alliance.edu.in/uploads/faculty_image/dr-prakash-kanive.jpg"
+  },
+  {
+    "slug": "dr-vedashree-a",
+    "name": "Dr. Vedashree A.",
+    "role": "Professor",
+    "department": "Law",
+    "degree": "Ph.D. in Intellectual Property Rights",
+    "university": "Bengaluru University Law College",
+    "photoUrl": "https://www.alliance.edu.in/uploads/faculty_image/dr-vedashree-a.jpg"
+  },
+  {
+    "slug": "dr-shaheen-ebrahimkutty-a-v",
+    "name": "Dr. Shaheen Ebrahimkutty. A.V",
+    "role": "Associate Professor",
+    "department": "Liberal Arts",
+    "degree": "Ph.D. in English",
+    "university": "University of Kerala",
+    "photoUrl": "https://www.alliance.edu.in/uploads/faculty_image/dr-shaheen-ebrahimkutty-v1.webp"
+  },
+  {
+    "slug": "dr-subhradev-sen",
+    "name": "Dr. Subhradev Sen",
+    "role": "Associate Professor",
+    "department": "Mathematics",
+    "degree": "Ph.D. in Statistics",
+    "university": "Pondicherry University",
+    "photoUrl": "https://www.alliance.edu.in/uploads/faculty_image/dr-subhradev-sen.jpg"
+  },
+  {
+    "slug": "dr-shivaraj-s-m",
+    "name": "Dr. Shivaraj S.M.",
+    "role": "Assistant Professor",
+    "department": "Science",
+    "degree": "Ph.D. in Plant Biotechnology",
+    "university": "TERI School of Advanced Studies",
+    "photoUrl": "https://www.alliance.edu.in/uploads/faculty_image/dr-shivaraj-sm.jpg"
+  },
+  {
+    "slug": "dr-indu-sharma",
+    "name": "Dr. Indu Sharma",
+    "role": "Assistant Professor & Blended Learning Coordinator",
+    "department": "Management",
+    "degree": "Ph.D. in Consumer Behavior",
+    "university": "Alliance University",
+    "photoUrl": "https://www.alliance.edu.in/uploads/faculty_image/dr-indu-sharma.jpg"
+  },
+  {
+    "slug": "dr-mrinmoy-bhattacharjee",
+    "name": "Dr. Mrinmoy Bhattacharjee",
+    "role": "Professor & Area Chair - Marketing",
+    "department": "Management",
+    "degree": "Ph.D. in Commerce",
+    "university": "Assam University",
+    "photoUrl": "https://www.alliance.edu.in/uploads/faculty_image/dr-mrinmoy-bhattacharjee.jpg"
+  },
+  {
+    "slug": "dr-anupama-tiwari",
+    "name": "Dr. Anupama Tiwari",
+    "role": "Associate Professor",
+    "department": "Liberal Arts",
+    "degree": "Ph.D. in Hindi",
+    "university": "Dakshin Bharat Hindi Prachar Sabha",
+    "photoUrl": "https://www.alliance.edu.in/uploads/faculty_image/dr-anupama-tiwari.jpg"
+  },
+  {
+    "slug": "dr-uma-sreedhar",
+    "name": "Dr. Uma Sreedhar",
+    "role": "Professor & Head - Management Development Program",
+    "department": "Management",
+    "degree": "Ph.D. in Psychology",
+    "university": "Bangalore University",
+    "photoUrl": "https://www.alliance.edu.in/uploads/faculty_image/dr-uma-sreedhar-jan22.jpg"
+  },
+  {
+    "slug": "dr-sunil-kumar",
+    "name": "Dr. Sunil Kumar",
+    "role": "Professor & HOD - Economics",
+    "department": "Economics",
+    "degree": "Ph.D. in Economics",
+    "university": "Sambalpur University",
+    "photoUrl": "https://www.alliance.edu.in/uploads/faculty_image/dr-sunil-kumar.jpg"
+  },
+  {
+    "slug": "dr-arindam-das",
+    "name": "Dr. Arindam Das",
+    "role": "Professor and Program Director – Ph.D.",
+    "department": "Liberal Arts",
+    "degree": "Ph.D. in English",
+    "university": "Vidyasagar University",
+    "photoUrl": "https://www.alliance.edu.in/uploads/faculty_image/dr-arindam-das.jpg"
+  },
+  {
+    "slug": "dr-shilpa-s-chadichal",
+    "name": "Dr. Shilpa S. Chadichal",
+    "role": "Associate Professor & Program Director - UG",
+    "department": "Management",
+    "degree": "Ph.D. in Management",
+    "university": "Visvesvaraya Technological University",
+    "photoUrl": "https://www.alliance.edu.in/uploads/faculty_image/dr-shilpa-s-chadichal.jpg"
+  },
+  {
+    "slug": "dr-sandeep-dhariwal",
+    "name": "Dr. Sandeep Dhariwal",
+    "role": "Professor",
+    "department": "Engineering",
+    "degree": "Ph.D. in Electronics Engineering",
+    "university": "Banasthali University",
+    "photoUrl": "https://www.alliance.edu.in/uploads/faculty_image/dr-sandeep-dhariwal.jpg"
+  },
+  {
+    "slug": "dr-reeba-korah",
+    "name": "Dr. Reeba Korah",
+    "role": "Professor & Dean - ASAE",
+    "department": "Engineering",
+    "degree": "Ph.D. in Information & Communication Engineering",
+    "university": "Anna University",
+    "photoUrl": "https://www.alliance.edu.in/uploads/faculty_image/dr-reeba-korah-25-03-2022.jpg"
+  },
+  {
+    "slug": "dr-sengottaiyan-n",
+    "name": "Dr. Sengottaiyan N",
+    "role": "Professor & Director CoE (IOT)",
+    "department": "Engineering",
+    "degree": "Ph.D. in Wireless Sensor Networks",
+    "university": "Anna University",
+    "photoUrl": "https://www.alliance.edu.in/uploads/faculty_image/dr-sengottaiyan-n.jpg"
+  },
+  {
+    "slug": "dr-m-selvam",
+    "name": "Dr. M. Selvam",
+    "role": "Professor",
+    "department": "Engineering",
+    "degree": "Ph.D. in Computer Science and Engineering",
+    "university": "Anna University",
+    "photoUrl": "https://www.alliance.edu.in/uploads/faculty_image/dr-m-selvam-v1.webp"
+  },
+  {
+    "slug": "dr-r-c-karpagalakshmi",
+    "name": "Dr. R.C. Karpagalakshmi",
+    "role": "Professor",
+    "department": "Engineering",
+    "degree": "Ph.D. in Computer Science and Engineering",
+    "university": "Anna University",
+    "photoUrl": "https://www.alliance.edu.in/uploads/faculty_image/dr-rc-karpagalakshmi-v1.webp"
+  },
+  {
+    "slug": "dr-akey-sungheetha",
+    "name": "Dr. Akey Sungheetha",
+    "role": "Associate Professor",
+    "department": "Engineering",
+    "degree": "Ph.D. in Information and Communication Engineering",
+    "university": "Anna University",
+    "photoUrl": "https://www.alliance.edu.in/uploads/faculty_image/dr-akey-sungheetha.jpg"
+  },
+  {
+    "slug": "dr-rajesh-sharma-r",
+    "name": "Dr. Rajesh Sharma R",
+    "role": "Associate Professor",
+    "department": "Engineering",
+    "degree": "Ph.D. in Computer Science and Engineering",
+    "university": "Anna University",
+    "photoUrl": "https://www.alliance.edu.in/uploads/faculty_image/dr-rajesh-sharma-r.jpg"
+  },
+  {
+    "slug": "dr-rajkumar-n",
+    "name": "Dr. Rajkumar N",
+    "role": "Associate Professor",
+    "department": "Engineering",
+    "degree": "Ph.D. in Information and Communication Engineering",
+    "university": "Anna University",
+    "photoUrl": "https://www.alliance.edu.in/uploads/faculty_image/dr-rajkumar-n-v1.webp"
+  },
+  {
+    "slug": "dr-c-viji",
+    "name": "Dr. C. Viji",
+    "role": "Associate Professor",
+    "department": "Engineering",
+    "degree": "Ph.D. in Information and Communication Engineering",
+    "university": "Anna University",
+    "photoUrl": "https://www.alliance.edu.in/uploads/faculty_image/dr-c-viji.jpg"
+  },
+  {
+    "slug": "dr-gnanaprakasam-thangavel",
+    "name": "Dr. Gnanaprakasam Thangavel",
+    "role": "Professor & Associate Director - Career Planning and Development",
+    "department": "Engineering",
+    "degree": "Ph.D. in Computer Science and Engineering",
+    "university": "Anna University, Chennai",
+    "photoUrl": "https://www.alliance.edu.in/uploads/faculty_image/dr-gnanaprakasam-thangavel-v1.webp"
+  },
+  {
+    "slug": "dr-k-a-venkatesh",
+    "name": "Dr. K A Venkatesh",
+    "role": "Professor & Registrar (Examination & Evaluation)",
+    "department": "Mathematics",
+    "degree": "Ph.D. in Mathematics",
+    "university": "Alagappa University",
+    "photoUrl": "https://www.alliance.edu.in/uploads/faculty_image/dr-k-a-venkatesh-v1.webp"
+  },
+  {
+    "slug": "dr-m-senbagavalli",
+    "name": "Dr. M. Senbagavalli",
+    "role": "Associate Professor",
+    "department": "Engineering",
+    "degree": "Ph.D. in Information & Communication Engineering",
+    "university": "Anna University",
+    "photoUrl": "https://www.alliance.edu.in/uploads/faculty_image/dr-senbagavalli-m.jpg"
+  },
+  {
+    "slug": "dr-kavitha-r-gowda",
+    "name": "Dr. Kavitha R Gowda",
+    "role": "Associate Professor",
+    "department": "Management",
+    "degree": "Ph.D. in Management (Marketing)",
+    "university": "Dravidian University",
+    "photoUrl": "https://www.alliance.edu.in/uploads/faculty_image/dr-kavitha-r-gowda.jpg"
+  },
+  {
+    "slug": "dr-ajeet-sharma",
+    "name": "Dr. Ajeet Sharma",
+    "role": "Professor",
+    "department": "Management",
+    "degree": "Ph.D. in Management",
+    "university": "Guru Gobind Singh Indraprastha University",
+    "photoUrl": "https://www.alliance.edu.in/uploads/faculty_image/dr-ajeet-sharma.jpg"
+  },
+  {
+    "slug": "dr-apoorva-mishra",
+    "name": "Dr. Apoorva Mishra",
+    "role": "Assistant Professor",
+    "department": "Law",
+    "degree": "Ph.D. in Law",
+    "university": "Guru Gobind Singh Indraprastha University",
+    "photoUrl": "https://www.alliance.edu.in/uploads/faculty_image/dr-apoorva-mishra.jpg"
+  },
+  {
+    "slug": "dr-kapil-arora",
+    "name": "Dr. Kapil Arora",
+    "role": "Professor",
+    "department": "Management",
+    "degree": "Ph.D. in Management",
+    "university": "South Gujarat University",
+    "photoUrl": "https://www.alliance.edu.in/uploads/faculty_image/dr-kapil-arora.jpg"
+  },
+  {
+    "slug": "dr-satyendra-pratap-singh",
+    "name": "Dr. Satyendra Pratap Singh",
+    "role": "Professor & Area Chair – Finance",
+    "department": "Management",
+    "degree": "Ph.D. in Management",
+    "university": "Jiwaji University",
+    "photoUrl": "https://www.alliance.edu.in/uploads/faculty_image/dr-satyendra-pratap-singh.jpg"
+  },
+  {
+    "slug": "dr-abdul-hameed-a",
+    "name": "Dr. Abdul Hameed A",
+    "role": "Professor",
+    "department": "Management",
+    "degree": "Ph.D. in Management",
+    "university": "Bharathidasan University",
+    "photoUrl": "https://www.alliance.edu.in/uploads/faculty_image/dr-a-abdul-hameed.jpg"
+  },
+  {
+    "slug": "dr-a-varadaraj",
+    "name": "Dr. A Varadaraj",
+    "role": "Professor",
+    "department": "Management",
+    "degree": "Ph.D. in Management",
+    "university": "Bharathidasan University",
+    "photoUrl": "https://www.alliance.edu.in/uploads/faculty_image/dr-a-varadaraj.jpg"
+  },
+  {
+    "slug": "dr-j-lenin",
+    "name": "Dr. J. Lenin",
+    "role": "Professor & HOD - In Charge",
+    "department": "Engineering",
+    "degree": "Ph.D. in Computer Science and Engineering",
+    "university": "Manonmaniam Sundaranar University",
+    "photoUrl": "https://www.alliance.edu.in/uploads/faculty_image/dr-j-lenin.jpg"
+  },
+  {
+    "slug": "dr-k-ramalakshmi",
+    "name": "Dr. K. Ramalakshmi",
+    "role": "Professor & HOD - CSE & Director CoE (Computer Vision)",
+    "department": "Engineering",
+    "degree": "Ph.D. in Information & Communication Engineering",
+    "university": "Anna University",
+    "photoUrl": "https://www.alliance.edu.in/uploads/faculty_image/dr-k-ramalakshmi.jpg"
+  },
+  {
+    "slug": "dr-rupesh-kumar-m",
+    "name": "Dr. Rupesh Kumar M.",
+    "role": "Associate Professor",
+    "department": "Management",
+    "degree": "Ph.D. in Marketing",
+    "university": "Anna University, Chennai",
+    "photoUrl": "https://www.alliance.edu.in/uploads/faculty_image/rupesh-kumar.jpg"
+  },
+  {
+    "slug": "dr-aparna-pavani",
+    "name": "Dr. Aparna Pavani",
+    "role": "Associate Professor",
+    "department": "Management",
+    "degree": "Ph.D. in Finance",
+    "university": "Andhra University",
+    "photoUrl": "https://www.alliance.edu.in/uploads/faculty_image/dr-aparna-pavani-v1.webp"
+  },
+  {
+    "slug": "dr-chitra-krishnan",
+    "name": "Dr. Chitra Krishnan",
+    "role": "Associate Professor & School Coordinator - Curriculum Development Centre",
+    "department": "Liberal Arts",
+    "degree": "Ph.D. in South-Asian Diaspora Literature",
+    "university": "Andhra University",
+    "photoUrl": "https://www.alliance.edu.in/uploads/faculty_image/dr-chitra-krishnan.webp"
+  },
+  {
+    "slug": "dr-lopa-mandal",
+    "name": "Dr. Lopa Mandal",
+    "role": "Professor",
+    "department": "Engineering",
+    "degree": "Ph.D. in Computer Science and Engineering",
+    "university": "Jadavpur University",
+    "photoUrl": "https://www.alliance.edu.in/uploads/faculty_image/dr-lopa-mandal.jpg"
+  },
+  {
+    "slug": "dr-smitha-rajagopal",
+    "name": "Dr. Smitha Rajagopal",
+    "role": "Assistant Professor",
+    "department": "Engineering",
+    "degree": "Ph.D. in Computer Science and Engineering",
+    "university": "Manipal Academy of Higher Education",
+    "photoUrl": "https://www.alliance.edu.in/uploads/faculty_image/dr-smitha-rajagopal.jpg"
+  },
+  {
+    "slug": "dr-supriya-devi",
+    "name": "Dr. Supriya Devi",
+    "role": "Associate Professor",
+    "department": "Mathematics",
+    "degree": "Ph.D. in Applied Mathematics",
+    "university": "Amrita Vishwa Vidyalaya, Bangalore",
+    "photoUrl": "https://www.alliance.edu.in/uploads/faculty_image/dr-supriya-devi.jpg"
+  },
+  {
+    "slug": "dr-ila-rai",
+    "name": "Dr. Ila Rai",
+    "role": "Assistant Professor",
+    "department": "Engineering",
+    "degree": "Ph.D. in Power Electronics",
+    "university": "Amrita Vishwa Vidyapeetham, Bangalore",
+    "photoUrl": "https://www.alliance.edu.in/uploads/faculty_image/dr-ila-rai.jpg"
+  },
+  {
+    "slug": "dr-rekha-r-nair",
+    "name": "Dr. Rekha R Nair",
+    "role": "Associate Professor & Research Faculty",
+    "department": "Engineering",
+    "degree": "Ph.D. in Computer Science and Engineering",
+    "university": "Amrita Vishwa Vidyapeetham, Bengaluru",
+    "photoUrl": "https://www.alliance.edu.in/uploads/faculty_image/dr-rekha-r-nair.jpg"
+  },
+  {
+    "slug": "dr-tina-babu",
+    "name": "Dr. Tina Babu",
+    "role": "Associate Professor & Research Faculty",
+    "department": "Engineering",
+    "degree": "Ph.D. in Computer Science and Engineering",
+    "university": "Amrita Viswa Vidyapeetham, Bengaluru",
+    "photoUrl": "https://www.alliance.edu.in/uploads/faculty_image/dr-tina-babu.jpg"
+  },
+  {
+    "slug": "dr-sumit-kumar-banshal",
+    "name": "Dr. Sumit Kumar Banshal",
+    "role": "Associate Professor & Central Blended Learning Coordinator",
+    "department": "Engineering",
+    "degree": "Ph.D. in Computer Science and Engineering",
+    "university": "South Asian University (SAARC)",
+    "photoUrl": "https://www.alliance.edu.in/uploads/faculty_image/dr-sumit-kumar-banshal-1.webp"
+  },
+  {
+    "slug": "dr-sanjeev-s-padashetty",
+    "name": "Dr. Sanjeev S. Padashetty",
+    "role": "Professor",
+    "department": "Management",
+    "degree": "Ph.D. in Management",
+    "university": "Vinayaka Missions University",
+    "photoUrl": "https://www.alliance.edu.in/uploads/faculty_image/dr-sanjeev-s-padashetty.webp"
+  },
+  {
+    "slug": "dr-jeevanandam-j",
+    "name": "Dr. Jeevanandam J",
+    "role": "Professor & Executive Director - Center for Distance and Online Education",
+    "department": "Engineering",
+    "degree": "Ph.D. in Computer Science and Engineering",
+    "university": "VelTech University",
+    "photoUrl": "https://www.alliance.edu.in/uploads/faculty_image/dr-Jeevanandam-j.jpg"
+  },
+  {
+    "slug": "dr-shekhar-r",
+    "name": "Dr. Shekhar R.",
+    "role": "Professor and HOD (IT & M.Tech Programs)",
+    "department": "Engineering",
+    "degree": "Ph.D. in Computer Science and Engineering",
+    "university": "Manonmaniam Sundaranar University",
+    "photoUrl": "https://www.alliance.edu.in/uploads/faculty_image/dr-shekhar-r.jpg"
+  },
+  {
+    "slug": "dr-chetan-j-shelke",
+    "name": "Dr. Chetan J. Shelke",
+    "role": "Professor",
+    "department": "Engineering",
+    "degree": "Ph.D. in Computer Science and Engineering",
+    "university": "Sant Gadge Baba Amravati University",
+    "photoUrl": "https://www.alliance.edu.in/uploads/faculty_image/dr-chetan-j-shelke-v1.webp"
+  },
+  {
+    "slug": "dr-sajan-mathew",
+    "name": "Dr. Sajan Mathew",
+    "role": "Professor",
+    "department": "Management",
+    "degree": "Ph.D. in Management",
+    "university": "Vinayaka Missions University",
+    "photoUrl": "https://www.alliance.edu.in/uploads/faculty_image/dr-sajan-mathew.jpg"
+  },
+  {
+    "slug": "dr-goutam-k-kundu",
+    "name": "Dr. Goutam K. Kundu",
+    "role": "Professor",
+    "department": "Management",
+    "degree": "Ph.D. in Management",
+    "university": "VIT University, Vellore",
+    "photoUrl": "https://www.alliance.edu.in/uploads/faculty_image/dr-goutam-k-kundu-v1.webp"
+  },
+  {
+    "slug": "dr-r-niranchana",
+    "name": "Dr. R. Niranchana",
+    "role": "Assistant Professor",
+    "department": "Engineering",
+    "degree": "Ph.D. in Computer Science and Engineering",
+    "university": "Vellore Institute of Technology",
+    "photoUrl": "https://www.alliance.edu.in/uploads/faculty_image/dr-r-niranchana.jpg"
+  },
+  {
+    "slug": "dr-ananth-s",
+    "name": "Dr. Ananth S.",
+    "role": "Associate Professor",
+    "department": "Management",
+    "degree": "Ph.D. in Management",
+    "university": "Alagappa University",
+    "photoUrl": "https://www.alliance.edu.in/uploads/faculty_image/dr-ananth-s-v1.webp"
+  },
+  {
+    "slug": "dr-sasmita-bal",
+    "name": "Dr. Sasmita Bal",
+    "role": "Associate Professor",
+    "department": "Engineering",
+    "degree": "Ph.D. in Mechanical Engineering",
+    "university": "Kalinga Institute of Industrial Technology",
+    "photoUrl": "https://www.alliance.edu.in/uploads/faculty_image/dr-sasmita-bal.jpg"
+  },
+  {
+    "slug": "dr-anusuya-biswas",
+    "name": "Dr. Anusuya Biswas",
+    "role": "Associate Professor",
+    "department": "Economics",
+    "degree": "Ph.D. in Economics",
+    "university": "Amity University",
+    "photoUrl": "https://www.alliance.edu.in/uploads/faculty_image/dr-anusuya-biswas.jpg"
+  },
+  {
+    "slug": "dr-atanu-bhattacharyya",
+    "name": "Dr. Atanu Bhattacharyya",
+    "role": "Associate Professor",
+    "department": "Management",
+    "degree": "Ph.D. in Operations Management",
+    "university": "Lovely Professional University",
+    "photoUrl": "https://www.alliance.edu.in/uploads/faculty_image/dr-atanu-bhattacharyya-v1.webp"
+  },
+  {
+    "slug": "dr-sheila-mahapatra",
+    "name": "Dr. Sheila Mahapatra",
+    "role": "Professor & Associate Director - Research (Academics)",
+    "department": "Engineering",
+    "degree": "Ph.D. in Electrical & Electronics Communication",
+    "university": "The Northcap University",
+    "photoUrl": "https://www.alliance.edu.in/uploads/faculty_image/dr-sheila-mahapatra.jpg"
+  },
+  {
+    "slug": "dr-aby-k-thomas",
+    "name": "Dr. Aby K. Thomas",
+    "role": "Professor",
+    "department": "Engineering",
+    "degree": "Ph.D. in Electronics Engineering",
+    "university": "Sathyabama University",
+    "photoUrl": "https://www.alliance.edu.in/uploads/faculty_image/dr-aby-k-thomas-v1.webp"
+  },
+  {
+    "slug": "dr-a-ezil-sam-leni",
+    "name": "Dr. A. Ezil Sam Leni",
+    "role": "Professor",
+    "department": "Engineering",
+    "degree": "Ph.D. in Computer Science and Engineering",
+    "university": "Sathyabama University, Chennai",
+    "photoUrl": "https://www.alliance.edu.in/uploads/faculty_image/dr-a-ezil-sam-leni.jpg"
+  },
+  {
+    "slug": "dr-athira-b-kaimal",
+    "name": "Dr. Athira B Kaimal",
+    "role": "Associate Professor & Associate Director – RAISE",
+    "department": "Engineering",
+    "degree": "Ph.D. in Computer Science and Engineering",
+    "university": "Shri Venkateshwara University",
+    "photoUrl": "https://www.alliance.edu.in/uploads/faculty_image/dr-athira-b-kaimal.jpg"
+  },
+  {
+    "slug": "dr-rathnakar-achary",
+    "name": "Dr. Rathnakar Achary",
+    "role": "Associate Professor",
+    "department": "Engineering",
+    "degree": "Ph.D. in Computer Science and Engineering",
+    "university": "Sastra University",
+    "photoUrl": "https://www.alliance.edu.in/uploads/faculty_image/dr-rathnakar-achary-v1.webp"
+  },
+  {
+    "slug": "dr-smita-satapathy",
+    "name": "Dr. Smita Satapathy",
+    "role": "Associate Professor",
+    "department": "Law",
+    "degree": "Ph.D. in Criminal Law",
+    "university": "Siksha O Anusandhan, Bhubaneswar",
+    "photoUrl": "https://www.alliance.edu.in/uploads/faculty_image/dr-smita-satapathy.jpg"
+  },
+  {
+    "slug": "dr-sukanya-kundu",
+    "name": "Dr. Sukanya Kundu",
+    "role": "Professor & Area Chair",
+    "department": "Management",
+    "degree": "Ph.D. in Management",
+    "university": "Netaji Subhas Open University",
+    "photoUrl": "https://www.alliance.edu.in/uploads/faculty_image/dr-sukanya-kundu.jpg"
+  },
+  {
+    "slug": "dr-virendra-kumar-shrivastava",
+    "name": "Dr. Virendra Kumar Shrivastava",
+    "role": "Professor",
+    "department": "Engineering",
+    "degree": "Ph.D. in Data Mining",
+    "university": "Singhania University",
+    "photoUrl": "https://www.alliance.edu.in/uploads/faculty_image/dr-virendra-kumar-shrivastava.jpg"
+  },
+  {
+    "slug": "dr-vivekanand-jagannath-sajjan",
+    "name": "Dr. Vivekanand Jagannath Sajjan",
+    "role": "Assistant Professor",
+    "department": "Liberal Arts",
+    "degree": "Ph.D. in Kannada",
+    "university": "Central University of Karnataka",
+    "photoUrl": "https://www.alliance.edu.in/uploads/faculty_image/dr-vivekanand-jagannath-sajjan.jpg"
+  },
+  {
+    "slug": "dr-digamber-singh",
+    "name": "Dr. Digamber Singh",
+    "role": "Assistant Professor",
+    "department": "Engineering",
+    "degree": "Ph.D. in Mechanical Engineering",
+    "university": "MNIT Allahabad",
+    "photoUrl": "https://www.alliance.edu.in/uploads/faculty_image/dr-digamber-singh-v1.webp"
+  },
+  {
+    "slug": "dr-k-sathesh-kumar",
+    "name": "Dr. K. Sathesh Kumar",
+    "role": "Associate Professor",
+    "department": "Engineering",
+    "degree": "Ph.D. in Computer Science and Engineering",
+    "university": "Karpagam Academy of Higher Education",
+    "photoUrl": "https://www.alliance.edu.in/uploads/faculty_image/dr-k-sathesh-kumar-v1.webp"
+  },
+  {
+    "slug": "dr-seema-sambargi",
+    "name": "Dr. Seema Sambargi",
+    "role": "Professor",
+    "department": "Management",
+    "degree": "Ph.D. in Management",
+    "university": "Bharathiar University",
+    "photoUrl": "https://www.alliance.edu.in/uploads/faculty_image/dr-seema-sambargi.webp"
+  },
+  {
+    "slug": "dr-sakeena-hassan",
+    "name": "Dr. Sakeena Hassan",
+    "role": "Assistant Professor",
+    "department": "Law",
+    "degree": "Ph.D. in Law",
+    "university": "University of Kashmir",
+    "photoUrl": "https://www.alliance.edu.in/uploads/faculty_image/dr-sakeena-hassan.webp"
+  },
+  {
+    "slug": "dr-k-sasi-kala-rani",
+    "name": "Dr. K Sasi Kala Rani",
+    "role": "Professor & HOD - CSE (Work integrated programs)",
+    "department": "Engineering",
+    "degree": "Ph.D. in Computer Science and Engineering",
+    "university": "Anna University",
+    "photoUrl": "https://www.alliance.edu.in/uploads/faculty_image/dr-k-sasi-kala-rani.webp"
+  },
+  {
+    "slug": "dr-swetha-n",
+    "name": "Dr. Swetha N",
+    "role": "Associate Professor",
+    "department": "Management",
+    "degree": "Ph.D. in Management",
+    "university": "University of Mysore",
+    "photoUrl": "https://www.alliance.edu.in/uploads/faculty_image/dr-swetha-n.webp"
+  },
+  {
+    "slug": "dr-abhishek-thommandru",
+    "name": "Dr. Abhishek Thommandru",
+    "role": "Assistant Professor",
+    "department": "Law",
+    "degree": "Ph.D. in Law",
+    "university": "Vellore Institute of Technology",
+    "photoUrl": "https://www.alliance.edu.in/uploads/faculty_image/dr-abhishek-thommandru-v1-.webp"
+  },
+  {
+    "slug": "dr-nandish-manangi",
+    "name": "Dr. Nandish Manangi",
+    "role": "Professor & Program Head - MBA DT",
+    "department": "Management",
+    "degree": "Ph.D. in Management",
+    "university": "Alliance University",
+    "photoUrl": "https://www.alliance.edu.in/uploads/faculty_image/dr-nandish-manangi.webp"
+  },
+  {
+    "slug": "dr-rajeshkumar-lakshminarasimhan",
+    "name": "Dr. Rajeshkumar Lakshminarasimhan",
+    "role": "Professor",
+    "department": "Engineering",
+    "degree": "Ph.D. in Metal Matrix Composite",
+    "university": "Anna University",
+    "photoUrl": "https://www.alliance.edu.in/uploads/faculty_image/dr-rajeshkumar-lakshminarasimhan.webp"
+  },
+  {
+    "slug": "dr-sujith-p-surendran",
+    "name": "Dr. Sujith P Surendran",
+    "role": "Professor",
+    "department": "Law",
+    "degree": "Ph.D. in Renewable Energy Law",
+    "university": "University of Petroleum & Energy Studies",
+    "photoUrl": "https://www.alliance.edu.in/uploads/faculty_image/dr-sujith-p-surendran-v1.webp"
+  },
+  {
+    "slug": "dr-kaustubh-ray",
+    "name": "Dr. Kaustubh Ray",
+    "role": "Professor & HOD - Communication Design",
+    "department": "Design",
+    "degree": "Ph.D. in Cultural Studies",
+    "university": "Jadavpur University",
+    "photoUrl": "https://www.alliance.edu.in/uploads/faculty_image/dr-kaustubh-ray.webp"
+  },
+  {
+    "slug": "dr-bivitha-easo",
+    "name": "Dr. Bivitha Easo",
+    "role": "Assistant Professor",
+    "department": "Liberal Arts",
+    "degree": "Ph.D. in Comparative Literature",
+    "university": "University of Hyderabad",
+    "photoUrl": "https://www.alliance.edu.in/uploads/faculty_image/dr-bivitha-easo.webp"
+  },
+  {
+    "slug": "dr-sandeep-shede",
+    "name": "Dr. Sandeep Shede",
+    "role": "Assistant Professor",
+    "department": "Liberal Arts",
+    "degree": "Ph.D. in African Studies",
+    "university": "University of Mumbai",
+    "photoUrl": "https://www.alliance.edu.in/uploads/faculty_image/dr-sandeep-shede.webp"
+  },
+  {
+    "slug": "dr-sanjay-yadav",
+    "name": "Dr. Sanjay Yadav",
+    "role": "Associate Professor",
+    "department": "Mathematics",
+    "degree": "Ph.D. in Non-Linear partial differential equations",
+    "university": "IIT Roorkee",
+    "photoUrl": "https://www.alliance.edu.in/uploads/faculty_image/dr-sanjay-yadav.webp"
+  },
+  {
+    "slug": "dr-neeba-e-a",
+    "name": "Dr. Neeba E A",
+    "role": "Associate Professor & Associate Director - Curriculum Development Center",
+    "department": "Engineering",
+    "degree": "Ph.D. in Computer Science and Engineering",
+    "university": "Vel Tech University",
+    "photoUrl": "https://www.alliance.edu.in/uploads/faculty_image/dr-neeba-e-a.webp"
+  },
+  {
+    "slug": "dr-indran-suyambulingam",
+    "name": "Dr. Indran Suyambulingam",
+    "role": "Professor",
+    "department": "Engineering",
+    "degree": "Ph.D. in Mechanical Engineering",
+    "university": "Anna University",
+    "photoUrl": "https://www.alliance.edu.in/uploads/faculty_image/dr-indran-suyambulingam.webp"
+  },
+  {
+    "slug": "dr-c-venkatesh",
+    "name": "Dr. C Venkatesh",
+    "role": "Professor",
+    "department": "Engineering",
+    "degree": "Ph.D. in Mechanical Engineering",
+    "university": "Anna University",
+    "photoUrl": "https://www.alliance.edu.in/uploads/faculty_image/dr-c-venkatesh-v1.webp"
+  },
+  {
+    "slug": "dr-jayabhaduri-r",
+    "name": "Dr. Jayabhaduri R",
+    "role": "Professor",
+    "department": "Engineering",
+    "degree": "Ph.D. in Computer Science and Engineering",
+    "university": "Anna University",
+    "photoUrl": "https://www.alliance.edu.in/uploads/faculty_image/dr-r-jayabhaduri.webp"
+  },
+  {
+    "slug": "dr-rajasekar-rangasamy",
+    "name": "Dr. Rajasekar Rangasamy",
+    "role": "Professor",
+    "department": "Engineering",
+    "degree": "Ph.D. in Computer Science and Engineering",
+    "university": "Anna University",
+    "photoUrl": "https://www.alliance.edu.in/uploads/faculty_image/dr-rajasekar-rangasamy.webp"
+  },
+  {
+    "slug": "dr-revathi-t",
+    "name": "Dr. Revathi T",
+    "role": "Assistant Professor",
+    "department": "Engineering",
+    "degree": "Ph.D. in Computer Science and Engineering",
+    "university": "Anna University",
+    "photoUrl": "https://www.alliance.edu.in/uploads/faculty_image/dr-revathi-t.webp"
+  },
+  {
+    "slug": "dr-swastika-banerjee",
+    "name": "Dr. Swastika Banerjee",
+    "role": "Assistant Professor",
+    "department": "Science",
+    "degree": "Ph.D. in Botany",
+    "university": "University of Burdwan",
+    "photoUrl": "https://www.alliance.edu.in/uploads/faculty_image/dr-swastika-banerjee.webp"
+  }
+]
