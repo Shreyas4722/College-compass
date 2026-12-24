@@ -4,11 +4,12 @@ Map, walking directions and faculty directory for Alliance University's Central 
 
 - **Map**: campus buildings and paths from OpenStreetMap, with a satellite view.
 - **Directions**: shortest walking route along mapped paths, with turn-by-turn steps, from any pinned place or your own location.
+- **360° tour** (`/tour`): the university's own virtual tour, with a searchable list of scenes linked to the map.
 - **Faculty**: 174 people, searchable by name, role, department or university.
 - **Map editor** (`/admin`): pin places by clicking the map or standing at the entrance and using GPS.
-- **Offline**: the place list, campus outline and faculty directory work after the first visit. Directions and background map images need a connection.
+- **Offline**: the place list, campus outline and faculty directory work after the first visit. Directions, background map images and the 360° tour need a connection.
 
-Links can be shared: `/?place=library`, or `/?from=main-gate&to=library`.
+Links can be shared: `/?place=library`, `/tour?scene=Moot%20Court`, or `/?from=main-gate&to=library`.
 
 ## Run it locally
 

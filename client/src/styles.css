@@ -84,6 +84,18 @@ select, .stack input { width: 100%; display: block; margin-top: 0.2rem; padding:
 .steps small { color: var(--muted); font-variant-numeric: tabular-nums; }
 .stack { display: grid; gap: 0.75rem; }
 
+/* Tour */
+.tour-page iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+.tour-now { display: grid; gap: 0.25rem; justify-items: start; }
+.tour-now a { display: inline-flex; align-items: center; gap: 0.35rem; font-weight: 600; }
+.scenes { border-top: 1px solid var(--line); }
+.scenes summary { padding: 0.7rem 0.2rem; font-weight: 700; cursor: pointer; }
+.scenes summary small { margin-left: 0.5rem; font-weight: 400; color: var(--muted); }
+.scenes ul { padding-bottom: 0.6rem; }
+.scenes button { width: 100%; text-align: left; border: 0; background: none; border-radius: 6px; padding: 0.5rem 1.1rem; }
+.scenes button:hover { background: var(--wash); }
+.scenes button[aria-current='true'] { background: var(--ink); color: #fff; }
+
 /* Reading pages */
 .page { width: 100%; max-width: 1120px; margin: 0 auto; padding: 2rem 1.25rem 4rem; }
 .page h1 { font-size: 2.25rem; }
@@ -100,11 +112,13 @@ select, .stack input { width: 100%; display: block; margin-top: 0.2rem; padding:
 
 @media (max-width: 780px) {
   .topbar { padding: 0 0.75rem; gap: 0.5rem; }
-  .brand { font-size: 1rem; }
   .topbar nav a { padding-inline: 0.5rem; }
   .map-page { grid-template-columns: 1fr; grid-template-rows: 44% minmax(0, 1fr); }
   .map { grid-column: 1; grid-row: 1; }
   .panel { grid-row: 2; border-right: 0; border-top: 3px solid var(--gold); padding: 1rem; }
   .people { grid-template-columns: 1fr; }
+  .tour-page { grid-template-rows: 55% minmax(0, 1fr); }
 }
-@media (max-width: 480px) { .filters { grid-template-columns: 1fr; } }
+@media (max-width: 480px) {
+  .brand span { display: none; }
+  .filters { grid-template-columns: 1fr; } }

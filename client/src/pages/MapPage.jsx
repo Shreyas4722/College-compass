@@ -1,9 +1,10 @@
 import { useMemo, useState } from 'react'
-import { useSearchParams } from 'react-router-dom'
-import { ArrowLeft, ArrowUp, ArrowUpDown, CornerUpLeft, CornerUpRight, ExternalLink, Flag, LocateFixed, Navigation, Search, Undo2 } from 'lucide-react'
+import { Link, useSearchParams } from 'react-router-dom'
+import { ArrowLeft, ArrowUp, ArrowUpDown, CornerUpLeft, CornerUpRight, ExternalLink, Flag, LocateFixed, Navigation, Rotate3d, Search, Undo2 } from 'lucide-react'
 import { useApi } from '../api'
 import { CATEGORIES } from '../categories'
 import { locate } from '../geolocation'
+import { tourPath } from '../tour'
 import CampusMap from '../components/CampusMap'
 import Sign from '../components/Sign'
 import Status from '../components/Status'
@@ -105,7 +106,7 @@ function PlaceList({ places, onSelect }) {
           </li>
         ))}
       </ul>
-      <a className="btn" href="https://www.immersivetourz.com/allianceuniversity/index.html" target="_blank" rel="noreferrer">360° campus tour <ExternalLink size={16} /></a>
+      <Link className="btn" to="/tour"><Rotate3d size={18} /> 360° campus tour</Link>
       {!shown.length && <p className="notice">No places match. Try a shorter word or clear the filter.</p>}
     </>
   )
@@ -125,7 +126,9 @@ function PlaceDetails({ place, onBack, onDirections }) {
         ? <button className="btn btn-main" onClick={onDirections}><Navigation size={18} /> Directions</button>
         : <p className="callout">We don’t have an exact position for this place yet, so directions aren’t available.</p>}
       {place.position?.source === 'tour' && <p className="muted">The pin is approximate, within about 25 m.</p>}
-      {place.tourUrl && (
+      {tourPath(place.tourUrl) ? (
+        <Link className="btn" to={tourPath(place.tourUrl)}><Rotate3d size={18} /> See it in 360°</Link>
+      ) : place.tourUrl && (
         <a className="btn" href={place.tourUrl} target="_blank" rel="noreferrer">See it in 360° <ExternalLink size={16} /></a>
       )}
     </>
