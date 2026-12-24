@@ -9,8 +9,10 @@ const text = (max) => z.string().trim().max(max)
 const fields = z
   .object({
     name: text(120).min(2),
-    role: text(200).min(2),
-    department: text(80).min(2),
+    role: text(300),
+    group: text(80),
+    schools: z.array(text(80)).max(5),
+    bio: z.array(text(5000)).max(30),
     degree: text(200),
     university: text(200),
     photoUrl: z.url({ protocol: /^https$/ }),
@@ -20,9 +22,11 @@ const fields = z
     room: text(40),
   })
   .strict()
-const createBody = fields.partial().required({ name: true, role: true, department: true })
-const query = z.object({ q: text(100).optional(), department: text(80).optional() })
-const view = '-_id -__v -createdAt -updatedAt'
+const createBody = fields.partial().required({ name: true })
+const query = z.object({ q: text(100).optional(), school: text(80).optional() })
+const view = '-_id -__v -createdAt -updatedAt -source'
+// The list leaves out the long parts, which only a person's own page needs.
+const listView = `${view} -bio -sections`
 
 async function checkPlace(body) {
   if (body.placeSlug && !(await Place.exists({ slug: body.placeSlug }))) {
@@ -33,14 +37,14 @@ async function checkPlace(body) {
 
 export default Router()
   .get('/', async (req, res) => {
-    const { q, department } = query.parse(req.query)
+    const { q, school } = query.parse(req.query)
     const filter = {}
-    if (department) filter.department = department
+    if (school) filter.schools = school
     if (q) {
       const rx = new RegExp(escapeRegex(q), 'i')
-      filter.$or = [{ name: rx }, { role: rx }, { department: rx }, { university: rx }]
+      filter.$or = [{ name: rx }, { role: rx }, { degree: rx }, { university: rx }]
     }
-    res.json(await FacultyMember.find(filter).select(view).sort('name').lean())
+    res.json(await FacultyMember.find(filter).select(listView).sort('name').lean())
   })
   .get('/:slug', async (req, res) => {
     const member = await FacultyMember.findOne({ slug: req.params.slug }).select(view).lean()
@@ -49,7 +53,7 @@ export default Router()
   })
   .post('/', requireAdmin, async (req, res) => {
     const body = await checkPlace(createBody.parse(req.body))
-    const member = await FacultyMember.create({ ...body, slug: slugify(body.name) })
+    const member = await FacultyMember.create({ ...body, slug: slugify(body.name), source: 'manual' })
     res.status(201).json(await FacultyMember.findById(member._id).select(view).lean())
   })
   .patch('/:slug', requireAdmin, async (req, res) => {

@@ -65,7 +65,7 @@ export default function TourPage() {
         <div className="tour-now">
           <strong>{label}</strong>
           <button className="link" onClick={() => open(scene)}><RotateCcw size={16} aria-hidden="true" /> Go back to this scene</button>
-          {place && <Link to={`/?place=${place.slug}`}><MapPin size={16} aria-hidden="true" /> {place.name} on the map</Link>}
+          {place && <Link to={`/map?place=${place.slug}`}><MapPin size={16} aria-hidden="true" /> {place.name} on the map</Link>}
         </div>
         <label className="search">
           <Search size={20} aria-hidden="true" />

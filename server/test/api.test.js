@@ -8,10 +8,10 @@ const uri = process.env.TEST_MONGODB_URI || 'mongodb://127.0.0.1:27017/college_c
 
 const { createApp } = await import('../src/app.js')
 const { createRouter } = await import('../src/lib/routing.js')
-const { seed, seedIfEmpty } = await import('../src/lib/seed.js')
+const { seed, seedPlacesIfEmpty, syncUniversityData } = await import('../src/lib/seed.js')
 const { default: Place } = await import('../src/models/Place.js')
 const { default: FacultyMember } = await import('../src/models/FacultyMember.js')
-const { router: campusRouter, seedPlaces } = await import('../src/lib/campusData.js')
+const { router: campusRouter, seedFaculty, seedPlaces, seedSchools } = await import('../src/lib/campusData.js')
 const { gridNetwork } = await import('./fixtures.js')
 
 const api = request(createApp({ router: createRouter(gridNetwork) }))
@@ -40,11 +40,46 @@ test('lists, filters and searches places', async () => {
   await api.get('/api/places?q=(((').expect(200)
 })
 
-test('lists and searches faculty', async () => {
+test('lists people without their long profiles, and filters by school', async () => {
   const all = await api.get('/api/faculty').expect(200)
-  assert.equal(all.body.length, 174)
-  const law = await api.get('/api/faculty?department=Law').expect(200)
-  assert.ok(law.body.length && law.body.every((f) => f.department === 'Law'))
+  assert.equal(all.body.length, seedFaculty.length)
+  assert.ok(all.body.every((f) => !f.bio && !f.sections))
+  const law = await api.get('/api/faculty?school=law').expect(200)
+  assert.ok(law.body.length && law.body.every((f) => f.schools.includes('law')))
+  const person = await api.get('/api/faculty/dr-anirudh-sridhar').expect(200)
+  assert.ok(person.body.bio.length)
+})
+
+test('schools have their departments and a count of people', async () => {
+  const all = await api.get('/api/schools').expect(200)
+  assert.equal(all.body.length, seedSchools.length)
+  const law = all.body.find((s) => s.slug === 'law')
+  assert.equal(law.people, seedFaculty.filter((f) => f.schools.includes('law')).length)
+  const detail = await api.get('/api/schools/law').expect(200)
+  assert.ok(detail.body.departments.length && detail.body.departments.every((d) => d.about.length))
+  await api.get('/api/schools/nope').expect(404)
+})
+
+test('every school on the map and every person points at something that exists', () => {
+  const places = new Set(seedPlaces.map((p) => p.slug))
+  const schools = new Set(seedSchools.map((s) => s.slug))
+  assert.deepEqual(seedSchools.filter((s) => s.placeSlug && !places.has(s.placeSlug)), [])
+  assert.deepEqual(seedFaculty.filter((f) => f.schools.some((s) => !schools.has(s))), [])
+})
+
+test('a new version of the university data replaces the old one, but keeps what was added by hand', async () => {
+  await admin(api.post('/api/faculty')).send({ name: 'Added By Hand' }).expect(201)
+  await admin(api.patch('/api/faculty/dr-anirudh-sridhar')).send({ placeSlug: 'library', room: '12' }).expect(200)
+  // What an earlier version of the app stored.
+  await FacultyMember.collection.insertOne({ slug: 'left-long-ago', name: 'Left', role: 'Professor', department: 'Law' })
+  await FacultyMember.collection.updateOne({ slug: 'dr-anirudh-sridhar' }, { $set: { department: 'Liberal Arts' }, $unset: { source: 1 } })
+
+  assert.equal(await syncUniversityData(), null, 'the same version is not loaded twice')
+  await syncUniversityData({ force: true })
+  await api.get('/api/faculty/left-long-ago').expect(404)
+  await api.get('/api/faculty/added-by-hand').expect(200)
+  const kept = await FacultyMember.collection.findOne({ slug: 'dr-anirudh-sridhar' })
+  assert.deepEqual([kept.placeSlug, kept.room, kept.department], ['library', '12', undefined])
 })
 
 test('writes need the admin token', async () => {
@@ -82,7 +117,7 @@ test('re-seeding keeps hand-placed pins and does not duplicate', async () => {
   await seed()
   assert.equal((await Place.findOne({ slug: 'library' })).position.lat, 12.731)
   assert.equal(await Place.countDocuments(), seedPlaces.length)
-  assert.equal(await seedIfEmpty(), null)
+  assert.equal(await seedPlacesIfEmpty(), null)
 })
 
 test('moving a building moves the schools inside it', async () => {

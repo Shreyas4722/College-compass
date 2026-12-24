@@ -7,6 +7,7 @@ import { rateLimit } from 'express-rate-limit'
 import { config } from './config.js'
 import placeRoutes from './routes/places.js'
 import facultyRoutes from './routes/faculty.js'
+import schoolRoutes from './routes/schools.js'
 import { navigationRoutes } from './routes/navigation.js'
 import { requireAdmin } from './lib/auth.js'
 import { errorHandler, HttpError } from './lib/http.js'
@@ -32,6 +33,7 @@ export function createApp({ router } = {}) {
   app.get('/api/admin/check', requireAdmin, (_req, res) => res.json({ ok: true }))
   app.use('/api/places', placeRoutes)
   app.use('/api/faculty', facultyRoutes)
+  app.use('/api/schools', schoolRoutes)
   app.use('/api', navigationRoutes(router))
   app.use(() => { throw new HttpError(404, 'Not found') })
   app.use(errorHandler)

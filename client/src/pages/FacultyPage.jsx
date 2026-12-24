@@ -1,27 +1,31 @@
 import { useMemo, useState } from 'react'
-import { Link } from 'react-router-dom'
+import { useSearchParams } from 'react-router-dom'
 import { Search } from 'lucide-react'
 import { useApi } from '../api'
+import People from '../components/People'
 import Status from '../components/Status'
+import { withoutTitle } from '../names'
 
-const initials = (name) => name.replace(/^(Dr|Mr|Ms|Mrs|Prof)\.?\s+/i, '').split(/\s+/).slice(0, 2).map((w) => w[0]).join('')
-
-function Photo({ member }) {
-  const [failed, setFailed] = useState(false)
-  if (failed || !member.photoUrl) return <span className="photo" aria-hidden="true">{initials(member.name)}</span>
-  return <img className="photo" src={member.photoUrl} alt="" loading="lazy" width="64" height="64" referrerPolicy="no-referrer" onError={() => setFailed(true)} />
-}
+const PAGE = 60
 
 export default function FacultyPage() {
   const faculty = useApi('/faculty')
-  const [q, setQ] = useState('')
-  const [department, setDepartment] = useState('')
-  const all = faculty.data || []
-  const departments = useMemo(() => [...new Set(all.map((f) => f.department))].sort(), [all])
+  const schools = useApi('/schools')
+  const [params, setParams] = useSearchParams()
+  const [limit, setLimit] = useState(PAGE)
+  // In the address, so that coming back from someone's page keeps the search.
+  const [q, school, group] = ['q', 'school', 'group'].map((k) => params.get(k) || '')
+  const set = (key, value) => {
+    setLimit(PAGE)
+    setParams((p) => { value ? p.set(key, value) : p.delete(key); return p }, { replace: true })
+  }
+
+  const all = useMemo(() => [...(faculty.data || [])].sort((a, b) => withoutTitle(a.name).localeCompare(withoutTitle(b.name))), [faculty.data])
+  const groups = [...new Set(all.map((f) => f.group).filter(Boolean))]
   const needle = q.trim().toLowerCase()
   const shown = all.filter((f) =>
-    (!department || f.department === department) &&
-    [f.name, f.role, f.department, f.university, f.degree].join(' ').toLowerCase().includes(needle))
+    (!school || f.schools?.includes(school)) && (!group || f.group === group) &&
+    [f.name, f.role, f.university, f.degree].join(' ').toLowerCase().includes(needle))
 
   return (
     <main className="page">
@@ -32,29 +36,20 @@ export default function FacultyPage() {
           <div className="filters">
             <label className="search">
               <Search size={20} aria-hidden="true" />
-              <input type="search" value={q} onChange={(e) => setQ(e.target.value)} placeholder="Name, role or university" aria-label="Search faculty" />
+              <input type="search" value={q} onChange={(e) => set('q', e.target.value)} placeholder="Name, subject or university" aria-label="Search faculty" />
             </label>
-            <select value={department} onChange={(e) => setDepartment(e.target.value)} aria-label="Department">
-              <option value="">All departments</option>
-              {departments.map((d) => <option key={d}>{d}</option>)}
+            <select value={school} onChange={(e) => set('school', e.target.value)} aria-label="School">
+              <option value="">All schools</option>
+              {(schools.data || []).filter((s) => s.people).map((s) => <option key={s.slug} value={s.slug}>{s.name}</option>)}
+            </select>
+            <select value={group} onChange={(e) => set('group', e.target.value)} aria-label="Type of faculty">
+              <option value="">All types</option>
+              {groups.map((g) => <option key={g}>{g}</option>)}
             </select>
           </div>
-          <p className="count" role="status">{shown.length} {shown.length === 1 ? 'person' : 'people'}</p>
-          <ul className="people">
-            {shown.map((f) => (
-              <li key={f.slug}>
-                <Photo member={f} />
-                <div>
-                  <h2>{f.name}</h2>
-                  <p>{f.role}</p>
-                  <p className="muted">{f.department}. {[f.degree, f.university].filter(Boolean).join(', ')}</p>
-                  {f.officeHours && <p className="muted">Office hours: {f.officeHours}</p>}
-                  {f.email && <a href={`mailto:${f.email}`}>{f.email}</a>}
-                  {f.placeSlug && <Link to={`/?place=${f.placeSlug}`}>Find their office{f.room && ` (room ${f.room})`}</Link>}
-                </div>
-              </li>
-            ))}
-          </ul>
+          <p className="muted" role="status">{shown.length} {shown.length === 1 ? 'person' : 'people'}</p>
+          <People people={shown.slice(0, limit)} />
+          {shown.length > limit && <button className="btn more" onClick={() => setLimit(limit + PAGE)}>Show more</button>}
           {!shown.length && <p className="notice">Nobody matches. Try a surname on its own.</p>}
         </>
       )}

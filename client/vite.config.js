@@ -24,11 +24,11 @@ export default defineConfig({
         navigateFallbackDenylist: [/^\/api\//],
         runtimeCaching: [
           {
-            // Places, faculty and the campus map stay readable offline after one visit.
+            // Places, people, schools and the campus map stay readable offline after one visit.
             // Routes are left out: their URLs can hold the visitor's position.
-            urlPattern: ({ url }) => /^\/api\/(places|faculty|map)$/.test(url.pathname),
+            urlPattern: ({ url }) => /^\/api\/(map|(places|faculty|schools)(\/[^/]+)?)$/.test(url.pathname),
             handler: 'StaleWhileRevalidate',
-            options: { cacheName: 'campus-data', cacheableResponse: { statuses: [200] } },
+            options: { cacheName: 'campus-data', expiration: { maxEntries: 200 }, cacheableResponse: { statuses: [200] } },
           },
         ],
       },
