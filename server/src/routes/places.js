@@ -64,6 +64,8 @@ export default Router()
       { returnDocument: 'after', runValidators: true },
     ).select(view).lean()
     if (!place) throw new HttpError(404, 'Place not found')
+    // Places inside a building, such as schools, move with it.
+    if (set.position) await Place.updateMany({ building: place.name }, { $set: { position: set.position } })
     res.json(place)
   })
   .delete('/:slug', requireAdmin, async (req, res) => {

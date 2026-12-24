@@ -12,13 +12,14 @@ const placeSchema = new mongoose.Schema(
     floor: String,
     description: String,
     tourUrl: String,
-    // Absent until someone has a real coordinate for the place. Never guessed.
+    // Absent until there is evidence for one. 'tour' positions were triangulated from the
+    // university's aerial 360 tour and are good to about 25 m. See the README.
     position: {
       type: new mongoose.Schema(
         {
           lat: { type: Number, required: true },
           lng: { type: Number, required: true },
-          source: { type: String, enum: ['osm', 'survey'], required: true },
+          source: { type: String, enum: ['osm', 'survey', 'tour'], required: true },
           osmId: String,
         },
         { _id: false },

@@ -10,6 +10,10 @@ import Status from '../components/Status'
 
 const ME = 'me'
 
+/** Schools share a building's position, so only the building gets a pin unless one is selected. */
+const onMap = (places, selected) => places.filter((p) =>
+  p === selected || (!p.building && p.name !== selected?.building))
+
 /** All state that is worth sharing lives in the URL: ?place=, ?from= and ?to=. */
 export default function MapPage() {
   const [params, setParams] = useSearchParams()
@@ -43,7 +47,7 @@ export default function MapPage() {
     <main className="map-page">
       <CampusMap
         campus={campus.data}
-        places={list}
+        places={onMap(list, selected)}
         selected={selected?.slug}
         onSelect={(slug) => go(directing ? { from, to: slug } : { place: slug })}
         route={route.data}
@@ -96,12 +100,12 @@ function PlaceList({ places, onSelect }) {
           <li key={p.slug}>
             <button onClick={() => onSelect(p.slug)}>
               <Sign category={p.category} />
-              <span><strong>{p.name}</strong><small>{p.position ? p.description : 'Not on the map yet'}</small></span>
+              <span><strong>{p.name}</strong><small>{p.position ? (p.building ? `In ${p.building}` : p.description) : 'Not on the map yet'}</small></span>
             </button>
           </li>
         ))}
       </ul>
-      <a className="btn" href="https://www.immersivetourz.com/allianceuniversity/" target="_blank" rel="noreferrer">360° campus tour <ExternalLink size={16} /></a>
+      <a className="btn" href="https://www.immersivetourz.com/allianceuniversity/index.html" target="_blank" rel="noreferrer">360° campus tour <ExternalLink size={16} /></a>
       {!shown.length && <p className="notice">No places match. Try a shorter word or clear the filter.</p>}
     </>
   )
@@ -120,8 +124,9 @@ function PlaceDetails({ place, onBack, onDirections }) {
       {place.position
         ? <button className="btn btn-main" onClick={onDirections}><Navigation size={18} /> Directions</button>
         : <p className="callout">We don’t have an exact position for this place yet, so directions aren’t available.</p>}
+      {place.position?.source === 'tour' && <p className="muted">The pin is approximate, within about 25 m.</p>}
       {place.tourUrl && (
-        <a className="btn" href={place.tourUrl} target="_blank" rel="noreferrer">360° tour <ExternalLink size={16} /></a>
+        <a className="btn" href={place.tourUrl} target="_blank" rel="noreferrer">See it in 360° <ExternalLink size={16} /></a>
       )}
     </>
   )

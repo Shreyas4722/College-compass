@@ -43,10 +43,16 @@ npm test
 | File in `server/data` | Source |
 | --- | --- |
 | `campus-map.geojson`, `network.json` | OpenStreetMap, written by `npm run import:osm` |
-| `places.json` | The team's list of places. Positions come from OpenStreetMap when the place is linked by `osmId` or its name matches exactly |
+| `places.json` | The team's list of places. Names, and which school is in which building, come from the university's [360° tour](https://www.immersivetourz.com/allianceuniversity/index.html). See below for positions |
 | `faculty.json` | The list from version 1 of this app, based on the university website |
 
-Places without a known position are shown as "Not on the map yet" and can't be used for directions. We never guess a position. Pin them at `/admin`.
+Each position records its `source`:
+
+- `osm`: a gate or building in OpenStreetMap, linked by `osmId`.
+- `tour`: worked out by triangulating the building labels in the tour's eight aerial panoramas, fitted to the main gate and four building outlines in OpenStreetMap. When a known building was left out of the fit, it landed 15 to 21 m from its true position, so treat these as good to about 25 m. The app labels them as approximate.
+- `survey`: pinned by hand at `/admin`. These always win over the other two.
+
+Places without a position are shown as "Not on the map yet" and can't be used for directions.
 
 `npm run seed` loads `places.json` and `faculty.json` into the database. It deletes nothing and keeps pins that were set by hand, but it does overwrite other edits to those same records.
 
@@ -75,8 +81,8 @@ Deploy the API first, because the new site can't use the version 1 API. Version 
 
 ## Roadmap
 
-1. **Pin the remaining places.** OpenStreetMap has the academic buildings but not their names, so 21 of 25 places still need a pin. One walk around campus with `/admin` open on a phone covers it.
-2. **Add the names and missing footpaths to OpenStreetMap**, then run `npm run import:osm` again. This improves the routes.
+1. **Pin the remaining 10 places and tighten the approximate ones.** One walk around campus with `/admin` open on a phone covers it. Pin entrances, not the middle of buildings.
+2. **Add the names, missing buildings and footpaths to OpenStreetMap**, then run `npm run import:osm` again. This improves the routes.
 3. **Add faculty offices.** The API already accepts `placeSlug`, `room` and `officeHours`, and the site shows them. The data has to be collected.
 4. **Rooms and floors**, starting with the busiest block: "Room 304, third floor, left from the lift".
 5. **QR signs at entrances** that open `/?from=<place>`, so visitors don't need GPS.

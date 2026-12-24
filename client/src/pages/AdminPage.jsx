@@ -67,6 +67,7 @@ function PinEditor({ token, onSignOut }) {
     keep(await api(`/places/${slug}`, { method: 'PATCH', token, body: JSON.stringify({ position: { lat: draft[0], lng: draft[1] } }) }))
     setDraft(null)
     setFound(null)
+    places.reload() // schools move with their building
     setMessage(`Saved ${place.name}.`)
   })
   const gps = () => run(async () => {
@@ -110,7 +111,7 @@ function PinEditor({ token, onSignOut }) {
             <li key={p.slug}>
               <button onClick={() => select(p.slug)} aria-current={p.slug === slug}>
                 <Sign category={p.category} />
-                <span><strong>{p.name}</strong><small>{!p.position ? 'Needs a pin' : p.position.source === 'osm' ? 'From OpenStreetMap' : 'Pinned by hand'}</small></span>
+                <span><strong>{p.name}</strong><small>{!p.position ? 'Needs a pin' : { osm: 'From OpenStreetMap', tour: 'Approximate, from the 360° tour', survey: 'Pinned by hand' }[p.position.source]}</small></span>
               </button>
             </li>
           ))}

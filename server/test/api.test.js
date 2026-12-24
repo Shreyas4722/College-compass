@@ -34,6 +34,8 @@ test('lists, filters and searches places', async () => {
   assert.equal(all.body.length, seedPlaces.length)
   const food = await api.get('/api/places?category=dining&q=nescafe').expect(200)
   assert.deepEqual(food.body.map((p) => p.slug), ['nescafe'])
+  const moot = await api.get('/api/places?q=moot').expect(200)
+  assert.equal(moot.body[0].building, 'Learning Centre 1')
   await api.get('/api/places?category=nope').expect(400)
   await api.get('/api/places?q=(((').expect(200)
 })
@@ -69,7 +71,7 @@ test('pinned places can be routed between, and unpinned ones say why not', async
   const saved = await pin('library', 12.731, 77.71).expect(200)
   assert.equal(saved.body.position.source, 'survey')
   const r = await api.get('/api/route?from=main-gate&to=library').expect(200)
-  assert.equal(r.body.steps.at(-1).text, 'Arrive at Library')
+  assert.equal(r.body.steps.at(-1).text, 'Arrive at Central Library')
   await api.get('/api/route?from=12.7301,77.7091&to=library').expect(200)
   await api.get('/api/route?from=library&to=library').expect(400)
   await api.get('/api/route?from=nowhere&to=library').expect(404)
@@ -83,6 +85,12 @@ test('re-seeding keeps hand-placed pins and does not duplicate', async () => {
   assert.equal(await seedIfEmpty(), null)
 })
 
+test('moving a building moves the schools inside it', async () => {
+  await pin('learning-centre-2', 12.7318, 77.7083).expect(200)
+  assert.equal((await Place.findOne({ slug: 'school-of-design' })).position.lat, 12.7318)
+  assert.notEqual((await Place.findOne({ slug: 'school-of-law' })).position.lat, 12.7318)
+})
+
 test('unknown routes return JSON 404', async () => {
   const r = await api.get('/api/nope').expect(404)
   assert.equal(r.body.error, 'Not found')
@@ -92,6 +100,7 @@ test('every pinned seed place can be reached from the main gate on the real netw
   const pinned = seedPlaces.filter((p) => p.position)
   const gate = pinned.find((p) => p.slug === 'main-gate')
   assert.ok(pinned.length >= 4)
+  assert.ok(seedPlaces.every((p) => !p.building || seedPlaces.some((b) => b.name === p.building)), 'unknown building')
   for (const p of pinned.filter((x) => x !== gate)) {
     const r = campusRouter.findRoute(gate.position, p.position)
     assert.ok(r && r.distanceM < 2000, `${p.name}: ${r?.distanceM}`)
